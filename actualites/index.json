@@ -2,6 +2,39 @@
   "version": 2,
   "articles": [
     {
+      "id": "2026-12-02-europe-grisaille-coup-de-froid",
+      "date": "2026-12-02T10:05:00+01:00",
+      "folder": "2026-12-02-europe-grisaille-coup-de-froid",
+      "cover": "images/cover.jpg",
+      "category": {
+        "fr": "Saisons",
+        "en": "Seasons",
+        "es": "Estaciones",
+        "de": "Jahreszeiten",
+        "it": "Stagioni",
+        "pt": "Estações",
+        "ar": "الفصول"
+      },
+      "title": {
+        "fr": "L'Europe sous la grisaille, un coup de froid se dessine pour la semaine prochaine",
+        "en": "Europe under grey skies, a cold snap takes shape for next week",
+        "es": "Europa bajo un cielo gris, se perfila una ola de frío para la próxima semana",
+        "de": "Europa im Grau: Für nächste Woche zeichnet sich ein Kälteeinbruch ab",
+        "it": "L'Europa sotto il grigio, un'ondata di freddo si profila per la prossima settimana",
+        "pt": "A Europa sob céu cinzento, uma vaga de frio desenha-se para a próxima semana",
+        "ar": "أوروبا تحت سماء رمادية وموجة برد تلوح للأسبوع المقبل"
+      },
+      "summary": {
+        "fr": "Un vaste anticyclone piège nuages bas et brouillards sur une grande partie du continent. Le froid s'installe en Europe centrale et pourrait s'étendre la semaine prochaine.",
+        "en": "A large high traps low cloud and fog over much of the continent. Cold is settling over Central Europe and could spread next week.",
+        "es": "Un amplio anticiclón atrapa nubes bajas y nieblas sobre gran parte del continente. El frío se instala en Europa central y podría extenderse la próxima semana.",
+        "de": "Ein ausgedehntes Hoch hält Hochnebel und Nebel über weiten Teilen des Kontinents fest. In Mitteleuropa wird es kalt, und die Kälte könnte sich nächste Woche ausbreiten.",
+        "it": "Un vasto anticiclone intrappola nubi basse e nebbie su gran parte del continente. Il freddo si stabilisce in Europa centrale e potrebbe estendersi la prossima settimana.",
+        "pt": "Um vasto anticiclone prende nuvens baixas e nevoeiros sobre grande parte do continente. O frio instala-se na Europa Central e poderá estender-se na próxima semana.",
+        "ar": "مرتفع جوي واسع يحبس السحب المنخفضة والضباب فوق جزء كبير من القارة. البرد يستقر في أوروبا الوسطى وقد يمتد الأسبوع المقبل."
+      }
+    },
+    {
       "id": "2026-11-23-air-polaire-europe-pays-par-pays",
       "date": "2026-11-23T21:30:00+01:00",
       "folder": "2026-11-23-air-polaire-europe-pays-par-pays",
