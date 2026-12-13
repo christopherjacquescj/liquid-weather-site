@@ -1,0 +1,106 @@
+{
+  "id": "2026-12-13-ask-liquid-private-cloud-compute",
+  "cover": {
+    "credit": "Apple / Liquid Weather",
+    "license": ""
+  },
+  "body": {
+    "fr": [
+      "Nous l'avions annoncé le 27 octobre : c'est pour demain. À partir du lundi 14 décembre, Liquid Weather utilisera Apple Private Cloud Compute pour Ask Liquid, notre assistant, et pour les résumés météo.",
+      "## Ce qui change",
+      "Avec une connexion internet, Ask Liquid et les résumés s'appuieront sur un modèle plus puissant. Il tiendra compte de plus d'informations à la fois. Les réponses seront meilleures et plus précises. Hors ligne, c'est le modèle de votre iPhone qui répond, comme avant.",
+      "[[figure:fig1]]",
+      "## Et votre vie privée ?",
+      "En ligne, vos demandes passent par Private Cloud Compute, le service d'intelligence artificielle sécurisé d'Apple. Les données de votre demande ne sont ni stockées ni conservées une fois la réponse donnée.",
+      "## Rien à régler",
+      "L'application choisit toute seule le bon mode, selon que vous avez accès à internet ou non. L'écran et la façon de poser vos questions restent les mêmes.",
+      "Merci de votre confiance, et n'hésitez pas à nous faire vos retours."
+    ],
+    "en": [
+      "We announced it on 27 October: it arrives tomorrow. From Monday 14 December, Liquid Weather will use Apple Private Cloud Compute for Ask Liquid, our assistant, and for weather summaries.",
+      "## What changes",
+      "With an internet connection, Ask Liquid and summaries will rely on a more powerful model. It will take more information into account at once. Answers will be better and more precise. Offline, the model on your iPhone answers, as before.",
+      "[[figure:fig1]]",
+      "## What about your privacy?",
+      "Online, your requests go through Private Cloud Compute, Apple's secure artificial intelligence service. The data in your request is neither stored nor kept once the answer has been given.",
+      "## Nothing to set up",
+      "The app picks the right mode by itself, depending on whether you have internet access or not. The screen and the way you ask your questions stay the same.",
+      "Thank you for your trust, and feel free to send us your feedback."
+    ],
+    "es": [
+      "Lo anunciamos el 27 de octubre: llega mañana. A partir del lunes 14 de diciembre, Liquid Weather usará Apple Private Cloud Compute para Ask Liquid, nuestro asistente, y para los resúmenes del tiempo.",
+      "## Qué cambia",
+      "Con conexión a internet, Ask Liquid y los resúmenes se apoyarán en un modelo más potente. Tendrá en cuenta más información a la vez. Las respuestas serán mejores y más precisas. Sin conexión, responde el modelo de tu iPhone, como antes.",
+      "[[figure:fig1]]",
+      "## ¿Y tu privacidad?",
+      "En línea, tus peticiones pasan por Private Cloud Compute, el servicio de inteligencia artificial seguro de Apple. Los datos de tu petición no se almacenan ni se conservan una vez dada la respuesta.",
+      "## Nada que configurar",
+      "La aplicación elige sola el modo adecuado, según tengas acceso a internet o no. La pantalla y la forma de hacer tus preguntas siguen igual.",
+      "Gracias por tu confianza, y no dudes en enviarnos tus comentarios."
+    ],
+    "de": [
+      "Wir haben es am 27. Oktober angekündigt: Morgen ist es so weit. Ab Montag, 14. Dezember, nutzt Liquid Weather Apple Private Cloud Compute für Ask Liquid, unseren Assistenten, und für die Wetterzusammenfassungen.",
+      "## Was sich ändert",
+      "Mit Internetverbindung stützen sich Ask Liquid und die Zusammenfassungen auf ein leistungsstärkeres Modell. Es berücksichtigt mehr Informationen auf einmal. Die Antworten werden besser und genauer. Offline antwortet wie bisher das Modell auf deinem iPhone.",
+      "[[figure:fig1]]",
+      "## Und deine Privatsphäre?",
+      "Online laufen deine Anfragen über Private Cloud Compute, den sicheren KI-Dienst von Apple. Die Daten deiner Anfrage werden weder gespeichert noch aufbewahrt, sobald die Antwort gegeben wurde.",
+      "## Nichts einzustellen",
+      "Die App wählt selbst den richtigen Modus, je nachdem, ob du Internetzugang hast oder nicht. Der Bildschirm und die Art, deine Fragen zu stellen, bleiben gleich.",
+      "Danke für dein Vertrauen. Wir freuen uns über deine Rückmeldungen."
+    ],
+    "it": [
+      "Lo avevamo annunciato il 27 ottobre: arriva domani. Da lunedì 14 dicembre, Liquid Weather userà Apple Private Cloud Compute per Ask Liquid, il nostro assistente, e per i riepiloghi meteo.",
+      "## Che cosa cambia",
+      "Con una connessione internet, Ask Liquid e i riepiloghi si appoggeranno a un modello più potente. Terrà conto di più informazioni alla volta. Le risposte saranno migliori e più precise. Offline risponde il modello del tuo iPhone, come prima.",
+      "[[figure:fig1]]",
+      "## E la tua privacy?",
+      "Online, le tue richieste passano da Private Cloud Compute, il servizio di intelligenza artificiale sicuro di Apple. I dati della tua richiesta non vengono né archiviati né conservati una volta data la risposta.",
+      "## Niente da impostare",
+      "L'app sceglie da sola la modalità giusta, a seconda che tu abbia accesso a internet o no. Lo schermo e il modo di fare le domande restano gli stessi.",
+      "Grazie per la fiducia, e non esitare a inviarci i tuoi commenti."
+    ],
+    "pt": [
+      "Anunciámos a 27 de outubro: chega amanhã. A partir de segunda-feira, 14 de dezembro, o Liquid Weather vai usar o Apple Private Cloud Compute para o Ask Liquid, o nosso assistente, e para os resumos meteorológicos.",
+      "## O que muda",
+      "Com ligação à internet, o Ask Liquid e os resumos vão apoiar-se num modelo mais potente. Terá em conta mais informação de cada vez. As respostas serão melhores e mais precisas. Offline, responde o modelo do seu iPhone, como antes.",
+      "[[figure:fig1]]",
+      "## E a sua privacidade?",
+      "Online, os seus pedidos passam pelo Private Cloud Compute, o serviço de inteligência artificial seguro da Apple. Os dados do seu pedido não são armazenados nem conservados depois de dada a resposta.",
+      "## Nada a configurar",
+      "A aplicação escolhe sozinha o modo certo, consoante tenha ou não acesso à internet. O ecrã e a forma de fazer as suas perguntas continuam iguais.",
+      "Obrigado pela sua confiança, e não hesite em enviar-nos os seus comentários."
+    ],
+    "ar": [
+      "أعلنّا ذلك في 27 أكتوبر: الموعد غدًا. ابتداءً من الإثنين 14 ديسمبر، سيستخدم Liquid Weather خدمة Apple Private Cloud Compute من أجل Ask Liquid، مساعدنا، ومن أجل ملخصات الطقس.",
+      "## ما الذي يتغيّر",
+      "مع اتصال بالإنترنت، سيعتمد Ask Liquid والملخصات على نموذج أقوى. سيأخذ في الحسبان معلومات أكثر في آن واحد. ستكون الإجابات أفضل وأدق. ومن دون اتصال، يجيب النموذج الموجود على iPhone كما في السابق.",
+      "[[figure:fig1]]",
+      "## وماذا عن خصوصيتك؟",
+      "عند الاتصال، تمرّ طلباتك عبر Private Cloud Compute، خدمة الذكاء الاصطناعي الآمنة من Apple. لا تُخزَّن بيانات طلبك ولا يُحتفَظ بها بعد تقديم الإجابة.",
+      "## لا شيء لتضبطه",
+      "يختار التطبيق الوضع المناسب تلقائيًا، حسب توفر الإنترنت لديك أم لا. الشاشة وطريقة طرح أسئلتك تبقيان كما هما.",
+      "شكرًا على ثقتك، ولا تتردد في إرسال ملاحظاتك إلينا."
+    ]
+  },
+  "figures": {
+    "fig1": {
+      "file": "images/fig1.jpg",
+      "credit": "Apple / Liquid Weather",
+      "license": "",
+      "caption": {
+        "fr": "Ask Liquid : sur votre iPhone, ou avec le cloud sécurisé d'Apple quand vous êtes connecté.",
+        "en": "Ask Liquid: on your iPhone, or with Apple's secure cloud when you are online.",
+        "es": "Ask Liquid: en tu iPhone, o con la nube segura de Apple cuando tienes conexión.",
+        "de": "Ask Liquid: auf deinem iPhone oder mit der sicheren Cloud von Apple, wenn du online bist.",
+        "it": "Ask Liquid: sul tuo iPhone, o con il cloud sicuro di Apple quando sei connesso.",
+        "pt": "Ask Liquid: no seu iPhone, ou com a nuvem segura da Apple quando está ligado.",
+        "ar": "Ask Liquid: على جهاز iPhone الخاص بك، أو مع سحابة Apple الآمنة عندما تكون متصلاً."
+      }
+    }
+  },
+  "source": {
+    "name": "Apple — Build with the new Apple Foundation Model on Private Cloud Compute (WWDC 2026)",
+    "url": "https://developer.apple.com/videos/play/wwdc2026/319/"
+  }
+}

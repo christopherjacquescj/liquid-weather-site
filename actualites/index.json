@@ -2,6 +2,39 @@
   "version": 2,
   "articles": [
     {
+      "id": "2026-12-13-ask-liquid-private-cloud-compute",
+      "date": "2026-12-13T17:40:00+01:00",
+      "folder": "2026-12-13-ask-liquid-private-cloud-compute",
+      "cover": "images/cover.jpg",
+      "category": {
+        "fr": "Annonce",
+        "en": "Announcement",
+        "es": "Anuncio",
+        "de": "Ankündigung",
+        "it": "Annuncio",
+        "pt": "Anúncio",
+        "ar": "إعلان"
+      },
+      "title": {
+        "fr": "Dès demain, Ask Liquid et les résumés passent à Apple Private Cloud Compute",
+        "en": "From tomorrow, Ask Liquid and summaries move to Apple Private Cloud Compute",
+        "es": "Desde mañana, Ask Liquid y los resúmenes pasan a Apple Private Cloud Compute",
+        "de": "Ab morgen nutzen Ask Liquid und die Zusammenfassungen Apple Private Cloud Compute",
+        "it": "Da domani Ask Liquid e i riepiloghi passano ad Apple Private Cloud Compute",
+        "pt": "A partir de amanhã, o Ask Liquid e os resumos passam para o Apple Private Cloud Compute",
+        "ar": "ابتداءً من الغد، Ask Liquid والملخصات تنتقل إلى Apple Private Cloud Compute"
+      },
+      "summary": {
+        "fr": "Comme annoncé le 27 octobre, Ask Liquid et les résumés météo s'appuieront dès demain sur le cloud sécurisé d'Apple. Les réponses seront meilleures et plus précises.",
+        "en": "As announced on 27 October, Ask Liquid and weather summaries will rely on Apple's secure cloud from tomorrow. Answers will be better and more precise.",
+        "es": "Como anunciamos el 27 de octubre, Ask Liquid y los resúmenes del tiempo se apoyarán desde mañana en la nube segura de Apple. Las respuestas serán mejores y más precisas.",
+        "de": "Wie am 27. Oktober angekündigt, stützen sich Ask Liquid und die Wetterzusammenfassungen ab morgen auf die sichere Cloud von Apple. Die Antworten werden besser und genauer.",
+        "it": "Come annunciato il 27 ottobre, da domani Ask Liquid e i riepiloghi meteo si appoggeranno al cloud sicuro di Apple. Le risposte saranno migliori e più precise.",
+        "pt": "Como anunciado a 27 de outubro, o Ask Liquid e os resumos meteorológicos vão apoiar-se a partir de amanhã na nuvem segura da Apple. As respostas serão melhores e mais precisas.",
+        "ar": "كما أعلنّا في 27 أكتوبر، سيعتمد Ask Liquid وملخصات الطقس ابتداءً من الغد على سحابة Apple الآمنة. ستكون الإجابات أفضل وأدق."
+      }
+    },
+    {
       "id": "2026-12-13-noel-temps-change",
       "date": "2026-12-13T12:20:00+01:00",
       "folder": "2026-12-13-noel-temps-change",
