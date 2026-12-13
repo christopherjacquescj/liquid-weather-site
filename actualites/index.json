@@ -2,6 +2,39 @@
   "version": 2,
   "articles": [
     {
+      "id": "2026-12-13-noel-temps-change",
+      "date": "2026-12-13T12:20:00+01:00",
+      "folder": "2026-12-13-noel-temps-change",
+      "cover": "images/cover.jpg",
+      "category": {
+        "fr": "Saisons",
+        "en": "Seasons",
+        "es": "Estaciones",
+        "de": "Jahreszeiten",
+        "it": "Stagioni",
+        "pt": "Estações",
+        "ar": "الفصول"
+      },
+      "title": {
+        "fr": "Noël approche : le temps va-t-il changer sur l'Europe ?",
+        "en": "Christmas is near: will the weather change across Europe?",
+        "es": "Se acerca la Navidad: ¿cambiará el tiempo en Europa?",
+        "de": "Weihnachten rückt näher: Ändert sich das Wetter in Europa?",
+        "it": "Il Natale si avvicina: il tempo cambierà in Europa?",
+        "pt": "O Natal aproxima-se: vai mudar o tempo na Europa?",
+        "ar": "عيد الميلاد يقترب: هل سيتغير الطقس في أوروبا؟"
+      },
+      "summary": {
+        "fr": "Après un début de décembre calme et sec, l'Atlantique pourrait reprendre la main juste avant les fêtes. Le point sur ce que disent les prévisions.",
+        "en": "After a calm, dry start to December, the Atlantic could take over again just before the holidays. Here is what the forecasts say.",
+        "es": "Tras un inicio de diciembre tranquilo y seco, el Atlántico podría recuperar el control justo antes de las fiestas. Esto es lo que dicen las previsiones.",
+        "de": "Nach einem ruhigen, trockenen Dezemberbeginn könnte der Atlantik kurz vor den Feiertagen wieder das Ruder übernehmen. Das sagen die Vorhersagen.",
+        "it": "Dopo un inizio di dicembre calmo e asciutto, l'Atlantico potrebbe riprendere il comando poco prima delle feste. Ecco cosa dicono le previsioni.",
+        "pt": "Depois de um início de dezembro calmo e seco, o Atlântico pode retomar o controlo pouco antes das festas. Eis o que dizem as previsões.",
+        "ar": "بعد بداية هادئة وجافة لشهر ديسمبر، قد يستعيد الأطلسي زمام الأمور قبل الأعياد بقليل. إليكم ما تقوله التوقعات."
+      }
+    },
+    {
       "id": "2026-12-02-europe-grisaille-coup-de-froid",
       "date": "2026-12-02T10:05:00+01:00",
       "folder": "2026-12-02-europe-grisaille-coup-de-froid",
