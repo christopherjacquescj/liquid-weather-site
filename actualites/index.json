@@ -2,6 +2,39 @@
   "version": 2,
   "articles": [
     {
+      "id": "2026-12-20-liquid-weather-apple-tv",
+      "date": "2026-12-20T14:00:00+01:00",
+      "folder": "2026-12-20-liquid-weather-apple-tv",
+      "cover": "images/cover.jpg",
+      "category": {
+        "fr": "Annonce",
+        "en": "Announcement",
+        "es": "Anuncio",
+        "de": "Ankündigung",
+        "it": "Annuncio",
+        "pt": "Anúncio",
+        "ar": "إعلان"
+      },
+      "title": {
+        "fr": "Liquid Weather arrive bientôt sur Apple TV",
+        "en": "Liquid Weather is coming soon to Apple TV",
+        "es": "Liquid Weather llega pronto a Apple TV",
+        "de": "Liquid Weather kommt bald auf Apple TV",
+        "it": "Liquid Weather arriva presto su Apple TV",
+        "pt": "O Liquid Weather chega em breve à Apple TV",
+        "ar": "Liquid Weather قريبًا على Apple TV"
+      },
+      "summary": {
+        "fr": "La météo de Liquid Weather s’invite bientôt sur votre télévision, dans les 7 langues de l’app.",
+        "en": "Liquid Weather’s forecasts are coming soon to your TV, in all 7 of the app’s languages.",
+        "es": "El tiempo de Liquid Weather llega pronto a tu televisor, en los 7 idiomas de la app.",
+        "de": "Das Wetter von Liquid Weather kommt bald auf deinen Fernseher, in allen 7 Sprachen der App.",
+        "it": "Il meteo di Liquid Weather arriva presto sul tuo televisore, in tutte le 7 lingue dell’app.",
+        "pt": "O tempo do Liquid Weather chega em breve à sua televisão, nos 7 idiomas da app.",
+        "ar": "طقس Liquid Weather يصل قريبًا إلى تلفازك، بلغات التطبيق السبع."
+      }
+    },
+    {
       "id": "2026-12-13-ask-liquid-private-cloud-compute",
       "date": "2026-12-13T17:40:00+01:00",
       "folder": "2026-12-13-ask-liquid-private-cloud-compute",
