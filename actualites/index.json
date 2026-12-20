@@ -2,6 +2,39 @@
   "version": 2,
   "articles": [
     {
+      "id": "2026-12-20-el-nino-amerique-du-nord-neige",
+      "date": "2026-12-20T17:30:00+01:00",
+      "folder": "2026-12-20-el-nino-amerique-du-nord-neige",
+      "cover": "images/cover.jpg",
+      "category": {
+        "fr": "Saisons",
+        "en": "Seasons",
+        "es": "Estaciones",
+        "de": "Jahreszeiten",
+        "it": "Stagioni",
+        "pt": "Estações",
+        "ar": "الفصول"
+      },
+      "title": {
+        "fr": "Amérique du Nord : un El Niño très fort retarde l’arrivée de la neige",
+        "en": "North America: a very strong El Niño delays the arrival of snow",
+        "es": "América del Norte: un El Niño muy fuerte retrasa la llegada de la nieve",
+        "de": "Nordamerika: Ein sehr starker El Niño verzögert den Schnee",
+        "it": "Nord America: un El Niño molto forte ritarda l’arrivo della neve",
+        "pt": "América do Norte: um El Niño muito forte atrasa a chegada da neve",
+        "ar": "أمريكا الشمالية: إل نينيو قوي جدًا يؤخر وصول الثلوج"
+      },
+      "summary": {
+        "fr": "De Denver à Boston, la neige se fait attendre comme rarement. Le phénomène El Niño, proche de son maximum, modifie en profondeur le début de l’hiver sur le continent.",
+        "en": "From Denver to Boston, snow has rarely been this late. El Niño, close to its peak, is reshaping the start of winter across the continent.",
+        "es": "De Denver a Boston, la nieve se hace esperar como pocas veces. El Niño, cerca de su máximo, altera a fondo el inicio del invierno en el continente.",
+        "de": "Von Denver bis Boston lässt der Schnee so lange auf sich warten wie selten. El Niño, kurz vor seinem Höhepunkt, verändert den Winterbeginn auf dem Kontinent grundlegend.",
+        "it": "Da Denver a Boston la neve si fa attendere come raramente. El Niño, vicino al suo massimo, modifica in profondità l’inizio dell’inverno sul continente.",
+        "pt": "De Denver a Boston, a neve faz-se esperar como raramente. O El Niño, perto do seu máximo, altera profundamente o início do inverno no continente.",
+        "ar": "من دنفر إلى بوسطن، يتأخر الثلج كما لم يحدث إلا نادرًا. ظاهرة إل نينيو، القريبة من ذروتها، تغيّر بداية الشتاء في القارة بعمق."
+      }
+    },
+    {
       "id": "2026-12-20-liquid-weather-apple-tv",
       "date": "2026-12-20T14:00:00+01:00",
       "folder": "2026-12-20-liquid-weather-apple-tv",
