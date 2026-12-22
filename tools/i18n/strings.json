@@ -2976,6 +2976,58 @@
    "zh": "页码",
    "ja": "ページ",
    "ko": "페이지"
+  },
+  "The pollution and warnings maps, and Ask Liquid with Private Cloud Compute, are already in the app.": {
+   "de": "Die Karten zu Luftverschmutzung und Warnungen sowie Ask Liquid mit Private Cloud Compute sind schon in der App.",
+   "es": "Los mapas de contaminación y de avisos, y Ask Liquid con Private Cloud Compute, ya están en la app.",
+   "it": "Le mappe dell’inquinamento e delle allerte, e Ask Liquid con Private Cloud Compute, sono già nell’app.",
+   "pt": "Os mapas de poluição e de avisos, e o Ask Liquid com Private Cloud Compute, já estão na app.",
+   "nl": "De kaarten voor luchtvervuiling en waarschuwingen, en Ask Liquid met Private Cloud Compute, staan al in de app.",
+   "ru": "Карты загрязнения воздуха и предупреждений, а также Ask Liquid с Private Cloud Compute уже в приложении.",
+   "tr": "Kirlilik ve uyarı haritaları ile Private Cloud Compute destekli Ask Liquid artık uygulamada.",
+   "ar": "خرائط التلوث والتحذيرات، وAsk Liquid مع Private Cloud Compute، متوفرة الآن في التطبيق.",
+   "zh": "污染地图、预警地图，以及搭载 Private Cloud Compute 的 Ask Liquid，现已加入应用。",
+   "ja": "大気汚染と警報のマップ、そして Private Cloud Compute 対応の Ask Liquid が、すでにアプリに入っています。",
+   "ko": "대기 오염 및 기상 특보 지도, 그리고 Private Cloud Compute를 사용하는 Ask Liquid가 이미 앱에 들어 있습니다."
+  },
+  "Available since 14 December": {
+   "de": "Verfügbar seit 14. Dezember",
+   "es": "Disponible desde el 14 de diciembre",
+   "it": "Disponibile dal 14 dicembre",
+   "pt": "Disponível desde 14 de dezembro",
+   "nl": "Beschikbaar sinds 14 december",
+   "ru": "Доступно с 14 декабря",
+   "tr": "14 Aralık’tan beri kullanılabilir",
+   "ar": "متوفر منذ 14 ديسمبر",
+   "zh": "12月14日起推出",
+   "ja": "12月14日から利用可能",
+   "ko": "12월 14일부터 이용 가능"
+  },
+  "With an internet connection, Ask Liquid relies on a more powerful model: more information at once, better and more precise answers. Without a connection, it keeps working with the model on your iPhone.": {
+   "de": "Mit Internetverbindung nutzt Ask Liquid ein leistungsfähigeres Modell: mehr Informationen auf einmal, bessere und genauere Antworten. Ohne Verbindung funktioniert es weiter mit dem Modell auf deinem iPhone.",
+   "es": "Con conexión a internet, Ask Liquid usa un modelo más potente: más información a la vez y respuestas mejores y más precisas. Sin conexión, sigue funcionando con el modelo de tu iPhone.",
+   "it": "Con una connessione internet, Ask Liquid si affida a un modello più potente: più informazioni insieme, risposte migliori e più precise. Senza connessione continua a funzionare con il modello del tuo iPhone.",
+   "pt": "Com ligação à internet, o Ask Liquid usa um modelo mais potente: mais informação de uma vez, respostas melhores e mais precisas. Sem ligação, continua a funcionar com o modelo do seu iPhone.",
+   "nl": "Met een internetverbinding gebruikt Ask Liquid een krachtiger model: meer informatie tegelijk, betere en preciezere antwoorden. Zonder verbinding werkt het gewoon verder met het model op je iPhone.",
+   "ru": "При подключении к интернету Ask Liquid использует более мощную модель: больше данных сразу, более точные и полезные ответы. Без подключения он продолжает работать с моделью на вашем iPhone.",
+   "tr": "İnternet bağlantısı varken Ask Liquid daha güçlü bir model kullanır: aynı anda daha fazla bilgi, daha iyi ve daha net yanıtlar. Bağlantı yokken iPhone’unuzdaki modelle çalışmaya devam eder.",
+   "ar": "عند الاتصال بالإنترنت، يعتمد Ask Liquid على نموذج أقوى: معلومات أكثر في آن واحد وإجابات أفضل وأدق. ومن دون اتصال، يواصل العمل بالنموذج الموجود على iPhone.",
+   "zh": "联网时，Ask Liquid 会使用更强大的模型：一次处理更多信息，回答更好、更准确。没有网络时，它继续使用 iPhone 上的模型。",
+   "ja": "インターネットに接続していると、Ask Liquid はより高性能なモデルを使います。一度に多くの情報を扱い、より的確な答えを返します。接続がなくても、iPhone 上のモデルで動き続けます。",
+   "ko": "인터넷에 연결되어 있으면 Ask Liquid가 더 강력한 모델을 사용해 더 많은 정보를 한 번에 처리하고 더 정확한 답을 줍니다. 연결이 없어도 iPhone의 모델로 계속 작동합니다."
+  },
+  "If you use Ask Liquid with an internet connection, your question and the weather information shown may be sent to Apple Private Cloud Compute to prepare the answer. According to Apple, this data is used only to answer your request and is neither stored nor kept afterwards. Without a connection, everything stays on your device.": {
+   "de": "Wenn du Ask Liquid mit Internetverbindung nutzt, können deine Frage und die angezeigten Wetterdaten an Apple Private Cloud Compute gesendet werden, um die Antwort zu erstellen. Laut Apple werden diese Daten nur zur Beantwortung deiner Anfrage verwendet und danach weder gespeichert noch aufbewahrt. Ohne Verbindung bleibt alles auf deinem Gerät.",
+   "es": "Si usas Ask Liquid con conexión a internet, tu pregunta y la información meteorológica mostrada pueden enviarse a Apple Private Cloud Compute para preparar la respuesta. Según Apple, estos datos solo se usan para responder a tu petición y no se almacenan ni se conservan después. Sin conexión, todo se queda en tu dispositivo.",
+   "it": "Se usi Ask Liquid con una connessione internet, la tua domanda e le informazioni meteo mostrate possono essere inviate ad Apple Private Cloud Compute per preparare la risposta. Secondo Apple, questi dati servono solo a rispondere alla tua richiesta e non vengono né archiviati né conservati in seguito. Senza connessione, tutto resta sul tuo dispositivo.",
+   "pt": "Se usar o Ask Liquid com ligação à internet, a sua pergunta e a informação meteorológica apresentada podem ser enviadas para o Apple Private Cloud Compute para preparar a resposta. Segundo a Apple, estes dados servem apenas para responder ao seu pedido e não são armazenados nem conservados depois. Sem ligação, tudo fica no seu dispositivo.",
+   "nl": "Als je Ask Liquid gebruikt met een internetverbinding, kunnen je vraag en de getoonde weergegevens naar Apple Private Cloud Compute worden gestuurd om het antwoord te maken. Volgens Apple worden deze gegevens alleen gebruikt om je vraag te beantwoorden en daarna niet opgeslagen of bewaard. Zonder verbinding blijft alles op je apparaat.",
+   "ru": "Если вы пользуетесь Ask Liquid при подключении к интернету, ваш вопрос и показанные данные о погоде могут отправляться в Apple Private Cloud Compute для подготовки ответа. По словам Apple, эти данные используются только для ответа на ваш запрос и после этого не хранятся. Без подключения всё остаётся на вашем устройстве.",
+   "tr": "Ask Liquid’i internet bağlantısıyla kullanırsanız, sorunuz ve gösterilen hava durumu bilgileri yanıtı hazırlamak için Apple Private Cloud Compute’a gönderilebilir. Apple’a göre bu veriler yalnızca isteğinizi yanıtlamak için kullanılır ve sonrasında saklanmaz. Bağlantı yokken her şey cihazınızda kalır.",
+   "ar": "إذا استخدمت Ask Liquid مع اتصال بالإنترنت، فقد يُرسل سؤالك ومعلومات الطقس المعروضة إلى Apple Private Cloud Compute لإعداد الإجابة. ووفقًا لـApple، تُستخدم هذه البيانات فقط للرد على طلبك ولا تُخزَّن ولا تُحفظ بعد ذلك. ومن دون اتصال، يبقى كل شيء على جهازك.",
+   "zh": "如果你在联网状态下使用 Ask Liquid，你的问题和显示的天气信息可能会发送到 Apple Private Cloud Compute 来生成回答。据 Apple 介绍，这些数据仅用于回答你的请求，之后既不会被存储也不会被保留。没有网络时，一切都留在你的设备上。",
+   "ja": "インターネットに接続した状態で Ask Liquid を使うと、質問と表示中の天気情報が回答作成のために Apple Private Cloud Compute に送られることがあります。Apple によると、これらのデータは質問への回答にのみ使われ、その後は保存も保持もされません。接続がない場合、すべてはデバイス内にとどまります。",
+   "ko": "인터넷에 연결된 상태로 Ask Liquid를 사용하면 질문과 표시된 날씨 정보가 답변을 만들기 위해 Apple Private Cloud Compute로 전송될 수 있습니다. Apple에 따르면 이 데이터는 요청에 답하는 데만 사용되며 이후 저장되거나 보관되지 않습니다. 연결이 없으면 모든 것이 기기에 남습니다."
   }
  },
  "sentences": {
