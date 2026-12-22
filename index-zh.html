@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050a22">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Liquid Weather — 适用于 iPhone、iPad 和 Apple Watch 的液态玻璃天气</title>
+<meta name="description" content="Liquid Weather 可对比多达 14 个天气模型（AROME、ICON、ARPEGE、GFS、ECMWF 等）：逐小时预报、高清动态地图、官方预警、月相和 AI 助手。适用于 iPhone、iPad 和 Apple Watch。免费，无广告。">
+<link rel="canonical" href="https://christopherjacquescj.github.io/liquid-weather-site/index-zh.html">
+<link rel="alternate" hreflang="fr" href="https://christopherjacquescj.github.io/liquid-weather-site/">
+<link rel="alternate" hreflang="en" href="https://christopherjacquescj.github.io/liquid-weather-site/index-en.html">
+<link rel="alternate" hreflang="de" href="https://christopherjacquescj.github.io/liquid-weather-site/index-de.html">
+<link rel="alternate" hreflang="es" href="https://christopherjacquescj.github.io/liquid-weather-site/index-es.html">
+<link rel="alternate" hreflang="it" href="https://christopherjacquescj.github.io/liquid-weather-site/index-it.html">
+<link rel="alternate" hreflang="pt" href="https://christopherjacquescj.github.io/liquid-weather-site/index-pt.html">
+<link rel="alternate" hreflang="nl" href="https://christopherjacquescj.github.io/liquid-weather-site/index-nl.html">
+<link rel="alternate" hreflang="tr" href="https://christopherjacquescj.github.io/liquid-weather-site/index-tr.html">
+<link rel="alternate" hreflang="ru" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ru.html">
+<link rel="alternate" hreflang="ar" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ar.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://christopherjacquescj.github.io/liquid-weather-site/index-zh.html">
+<link rel="alternate" hreflang="ja" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ja.html">
+<link rel="alternate" hreflang="ko" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://christopherjacquescj.github.io/liquid-weather-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liquid Weather">
+<meta property="og:title" content="Liquid Weather — 适用于 iPhone、iPad 和 Apple Watch 的液态玻璃天气">
+<meta property="og:description" content="Liquid Weather 可对比多达 14 个天气模型（AROME、ICON、ARPEGE、GFS、ECMWF 等）：逐小时预报、高清动态地图、官方预警、月相和 AI 助手。适用于 iPhone、iPad 和 Apple Watch。免费，无广告。">
+<meta property="og:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<meta property="og:url" content="https://christopherjacquescj.github.io/liquid-weather-site/index-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1fabf8d7">
+<script>document.documentElement.className='js'</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Liquid Weather","operatingSystem":"iOS, iPadOS, watchOS","applicationCategory":"WeatherApplication","description":"Liquid Weather 可对比多达 14 个天气模型（AROME、ICON、ARPEGE、GFS、ECMWF 等）：逐小时预报、高清动态地图、官方预警、月相和 AI 助手。适用于 iPhone、iPad 和 Apple Watch。免费，无广告。","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["fr","en","de","es","it","pt","nl","tr","ru","ar","zh-Hans","ja","ko"],"url":"https://christopherjacquescj.github.io/liquid-weather-site/index-zh.html"}</script>
+</head>
+<body class="page-home ">
+<a class="skip" href="#main">跳到正文</a>
+<div class="sky" aria-hidden="true"><canvas id="sky"></canvas><div class="moon" id="moon"><img src="assets/moon-full.webp?v=46697ee9" alt="" width="640" height="640" decoding="async"></div></div><div class="sky-scrim" aria-hidden="true"></div><canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<header class="nav" id="top">
+<div class="nav-in glass">
+<a class="brand" href="index-zh.html" aria-label="Liquid Weather"><img src="assets/icon.png" width="34" height="34" alt=""><span>Liquid Weather</span></a>
+<nav class="links" id="menu" aria-label="主导航">
+<a href="#app">App</a>
+<a href="actualites-zh.html">新闻</a>
+<a href="privacy-zh.html">隐私</a>
+<a href="support-zh.html">支持</a>
+<!--lang--><label class="lang-pick"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="lang-cur" aria-hidden="true"><span class="lang-name">简体中文</span><span class="lang-code">ZH</span></span><svg class="lang-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg><select class="lang-sel" aria-label="语言" autocomplete="off"><option value="index.html" lang="fr">Français</option><option value="index-en.html" lang="en">English</option><option value="index-de.html" lang="de">Deutsch</option><option value="index-es.html" lang="es">Español</option><option value="index-it.html" lang="it">Italiano</option><option value="index-pt.html" lang="pt">Português</option><option value="index-nl.html" lang="nl">Nederlands</option><option value="index-tr.html" lang="tr">Türkçe</option><option value="index-ru.html" lang="ru">Русский</option><option value="index-ar.html" lang="ar">العربية</option><option value="index-zh.html" lang="zh-Hans" selected>简体中文</option><option value="index-ja.html" lang="ja">日本語</option><option value="index-ko.html" lang="ko">한국어</option></select></label><!--/lang-->
+</nav>
+<div class="nav-cta">
+<a class="btn btn-coffee" href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener" aria-label="请我喝杯咖啡（Buy Me a Coffee，新标签页）"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v2M12 2.5v2"/></svg><span class="long">请我喝杯咖啡</span><span class="short" aria-hidden="true">咖啡</span></a>
+<a class="btn btn-store" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener" aria-label="在 App Store 下载 Liquid Weather（新标签页）"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>App Store</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="菜单"><span></span></button>
+</div>
+</div>
+</header>
+<!--fit--><script>(function(){var n=document.querySelector(".nav"),i=n&&n.querySelector(".nav-in");if(!i)return;function f(){var k;for(k=1;k<7;k++)n.classList.remove("fit"+k);for(k=1;k<7&&i.scrollWidth>i.clientWidth+1;k++)n.classList.add("fit"+k)}window.LWfitNav=f;f()})()</script><!--/fit-->
+<main id="main">
+<section class="tour" id="app" aria-label="App 导览">
+<span class="sky-mark" data-sky="now" style="top:0%" aria-hidden="true"></span><span class="sky-mark" data-sky="now" style="top:14%" aria-hidden="true"></span><span class="sky-mark" data-sky="fair" style="top:28%" aria-hidden="true"></span><span class="sky-mark" data-sky="fair" style="top:62%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:80%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:100%" aria-hidden="true"></span>
+<div class="tour-stage">
+<div class="tour-copy">
+<article class="chap chap-hero" data-chap="0">
+<h1 class="h-hero">看见天空的变化。</h1>
+<p class="lead">Liquid Weather 把全球最好的天气模型汇集在液态玻璃界面中。免费、无广告、无订阅，支持 13 种语言，提供 10 天逐小时预报。</p>
+<div class="cta">
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>在 App Store 下载</span></a>
+<a class="btn btn-glass btn-lg" href="#c-home" data-go="1">了解 App</a>
+</div>
+<div class="devs"><p class="devs-on">适用于</p><ul aria-label="支持的设备"><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.800" y="2.500" width="10.400" height="19" rx="2.800"/><path d="M10.300 18.600h3.400"/></svg><span>iPhone</span></a></li><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="2.800" y="4.500" width="18.400" height="15" rx="2.600"/><path d="M10.500 17.100h3"/></svg><span>iPad</span></a></li><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.300" y="6.200" width="11.400" height="11.600" rx="3.400"/><path d="m9.200 6.200.6-3.400h4.400l.6 3.400M9.200 17.800l.6 3.400h4.400l.6-3.400"/><path d="M17.700 10.600H19v2.800h-1.300"/></svg><span>Apple Watch</span></a></li></ul></div>
+</article>
+<article class="chap panel" data-chap="1" data-tab="home" id="c-home" aria-labelledby="c-home-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M3.500 11 12 4l8.500 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>首页</span></p>
+<h2 id="c-home-t" class="h-chap">你的天空，一目了然</h2>
+<p class="chap-text">一张鲜活的天空卡片：云、雨、雪、雷暴、月亮。往下是所有重要信息。</p>
+<ul class="ticks"><li>由设备端 AI 根据真实预报撰写的摘要</li><li>日出日落、逐小时预报</li><li>温度、风、湿度、能见度、云量、与常年值的差距</li><li>降水概率、空气质量、天气风险、气压、风向罗盘、花粉</li><li>轻点任意卡片查看完整详情</li></ul>
+
+</article><article class="chap panel" data-chap="2" data-tab="forecast" id="c-forecast" aria-labelledby="c-forecast-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span>预报</span></p>
+<h2 id="c-forecast-t" class="h-chap">最长 10 天，逐小时</h2>
+<p class="chap-text">每个变量都有自己的图表：温度、降水、风、紫外线、气压……拖动滑块即可读取精确数值。</p>
+<ul class="ticks"><li>最长 10 天预报和逐小时视图</li><li>可拖动的图表，即时读数</li><li>两种显示模式：精简或完整</li></ul>
+<div class="chips" role="group" aria-label="视图" data-chips="forecast"><button type="button" aria-pressed="true">Températures</button><button type="button" aria-pressed="false">Précipitations</button></div>
+</article><article class="chap panel" data-chap="3" data-tab="compare" id="c-compare" aria-labelledby="c-compare-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>对比</span></p>
+<h2 id="c-compare-t" class="h-chap">多达 14 个模型，一目了然</h2>
+<p class="chap-text">AROME、ICON、ARPEGE、GFS、ECMWF、UKMO 等众多模型并排显示：一致、分歧，以及预报在每次运行之间的变化。</p>
+<ul class="ticks"><li>所有模型在同一张图表上</li><li>模型排名和一致性指数</li><li>历次运行分析：预报有变化吗？</li></ul>
+<div class="chips" role="group" aria-label="视图" data-chips="compare"><button type="button" aria-pressed="true">Résumé</button><button type="button" aria-pressed="false">Quelques Nuages</button><button type="button" aria-pressed="false">Thermomètre</button></div>
+</article><article class="chap panel" data-chap="4" data-tab="maps" id="c-maps" aria-labelledby="c-maps-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="m3.500 6.500 5.500-2 6 2.500 5.500-2v13l-5.500 2-6-2.500-5.500 2z"/><path d="M9 4.500v13M15 7v13"/></svg><span>地图</span></p>
+<h2 id="c-maps-t" class="h-chap">动态的天空</h2>
+<p class="chap-text">温度、雨、风、云、雪、雷暴，逐小时动画呈现。根据缩放级别自动选择最精细的模型：法国上空使用 AROME HD。</p>
+<ul class="ticks"><li>图层：温度、雨、风、阵风、云、雪……</li><li>时间滑块与流畅动画</li><li>官方数据在设备上解码，无需服务器</li></ul>
+<div class="chips" role="group" aria-label="地图图层" data-chips="maps"><button type="button" aria-pressed="true">Température</button><button type="button" aria-pressed="false">Précipitations</button><button type="button" aria-pressed="false">Vent</button><button type="button" aria-pressed="false">Nuages</button><button type="button" aria-pressed="false">Cumul neige</button></div>
+</article><article class="chap panel" data-chap="5" data-tab="moon" id="c-moon" aria-labelledby="c-moon-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M19.500 14A8 8 0 0 1 10 4.500 8 8 0 1 0 19.500 14z"/><path d="M17 3.500v3M15.500 5h3"/></svg><span>Lunaria</span></p>
+<h2 id="c-moon-t" class="h-chap">精确计算的月亮</h2>
+<p class="chap-text">真实月相、月出月落、月食：全部来自星历计算，配有会变化月相的真实月亮。</p>
+<ul class="ticks"><li>今日月相与照亮比例</li><li>月出、月落与中天</li><li>月历</li></ul>
+<p class="moon-live" data-moon-names="新月|蛾眉月|上弦月|盈凸月|满月|亏凸月|下弦月|残月" data-moon-tpl="今天：{name}，约 {pct}% 被照亮。" hidden></p>
+</article>
+</div>
+<div class="tour-phone">
+<div class="phone" id="phone">
+<div class="phone-body"><i class="hw l act"></i><i class="hw l vup"></i><i class="hw l vdn"></i><i class="hw r pwr"></i><i class="hw r cam"></i><div class="phone-glass"><div class="screen" id="screen" role="img" aria-label="Liquid Weather 画面"><i class="island"></i>
+<div class="layer is-on" data-tab="home"><div class="page-clip"><div class="page"><img src="assets/home.webp?v=6bb90a4e" width="660" height="4438" alt="" decoding="async" fetchpriority="high"></div></div>
+<img class="ov top" src="assets/home-top.webp?v=c00883e1" width="660" height="170" alt=""><img class="ov bot" src="assets/home-tab.webp?v=7573b491" width="660" height="154" alt=""></div>
+</div></div></div>
+</div>
+<p class="phone-note">App 的真实截图，以法语显示（支持 13 种语言）。数据为截图当天。</p>
+</div>
+<ol class="tour-dots" aria-label="导览章节">
+<li><a href="#app" data-go="0" aria-label="看见天空的变化。"><span></span></a></li>
+<li><a href="#c-home" data-go="1" aria-label="首页"><span></span></a></li><li><a href="#c-forecast" data-go="2" aria-label="预报"><span></span></a></li><li><a href="#c-compare" data-go="3" aria-label="对比"><span></span></a></li><li><a href="#c-maps" data-go="4" aria-label="地图"><span></span></a></li><li><a href="#c-moon" data-go="5" aria-label="Lunaria"><span></span></a></li>
+</ol>
+</div>
+<script type="application/json" id="tour-data">{"screen":[660,1434],"hots":{"home":[5.682,91.736,19.318,5.649],"forecast":[23.0,91.736,19.318,5.649],"compare":[40.341,91.736,19.318,5.649],"maps":[57.682,91.736,19.318,5.649],"moon":[75.0,91.736,19.318,5.649]},"tabs":[{"id":"home","ratio":6.7242,"layers":[{"img":"assets/home.webp?v=6bb90a4e"}],"top":"assets/home-top.webp?v=c00883e1","bot":"assets/home-tab.webp?v=7573b491"},{"id":"forecast","ratio":7.25,"layers":[{"img":"assets/forecast-s0.webp?v=8556e8db","label":"Températures"},{"img":"assets/forecast-s1.webp?v=844b7ecc","label":"Précipitations"}],"top":"assets/forecast-top.webp?v=76a5504a","bot":"assets/forecast-tab.webp?v=e1511aac"},{"id":"compare","ratio":7.4636,"layers":[{"img":"assets/compare-s0.webp?v=650786d1","label":"Résumé"},{"img":"assets/compare-s1.webp?v=205d80a4","label":"Quelques Nuages"},{"img":"assets/compare-s2.webp?v=34c7e37e","label":"Thermomètre"}],"top":"assets/compare-top.webp?v=ca91ea26","bot":"assets/compare-tab.webp?v=a3e1572a"},{"id":"maps","layers":[{"img":"assets/map-l0.webp?v=2454cc52","label":"Température"},{"img":"assets/map-l1.webp?v=6444a206","label":"Précipitations"},{"img":"assets/map-l2.webp?v=951e3f59","label":"Vent"},{"img":"assets/map-l3.webp?v=60780834","label":"Nuages"},{"img":"assets/map-l4.webp?v=1a82eba0","label":"Cumul neige"}],"times":["assets/map-t0.webp?v=52d239e4","assets/map-t1.webp?v=77d78ab5","assets/map-t2.webp?v=77ea30d7","assets/map-t3.webp?v=0ad05a28","assets/map-t4.webp?v=a14b8e92","assets/map-t5.webp?v=ec3b6987","assets/map-t6.webp?v=0dcb1bc4","assets/map-t7.webp?v=34244625"]},{"id":"moon","ratio":6.8667,"layers":[{"img":"assets/moon.webp?v=b9cad843"}],"top":"assets/moon-top.webp?v=8013d1f9","bot":"assets/moon-tab.webp?v=1711b95f"}]}</script>
+</section>
+<section class="devsec sec" id="appareils" aria-labelledby="dev-t">
+<span class="sky-mark" data-sky="aurora" style="top:4%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:46%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="dev-t" class="h-sec">也适用于 iPad 和 Apple Watch。</h2><p class="lead">一款免费 App，适用于你的三种设备。每种设备都有为其屏幕尺寸设计的专属布局。</p></header>
+
+<div class="dev-row dev-ipad-row">
+<div class="dev-copy">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="2.800" y="4.500" width="18.400" height="15" rx="2.600"/><path d="M10.500 17.100h3"/></svg><span>iPad</span></p>
+<h3 class="h-chap">更大的屏幕，一次显示更多天气信息。</h3>
+<p class="chap-text">在 iPad 上，App 的标签页从 5 个增加到 7 个，并充分利用屏幕宽度。</p>
+<ul class="ticks"><li><b>逐小时</b>：逐小时表格，包含 15 项数据（温度、体感温度、雨、风、阵风、气压、紫外线……）及图表。模型由你选择。</li><li><b>风险</b>：八种风险（雨、雷暴、高温、风、寒冷、雪、冰、火灾），未来 7 天各按 0 到 6 评分。App 会说明每个分数的计算方式。</li><li><b>对比</b>：所有模型并排显示，图表更大。</li><li>为大屏设计的布局：预报分多个区域显示，详情页更宽。</li><li>适用于主屏幕的超大小组件。</li></ul>
+</div>
+<figure class="dev-fig dev-fig-ipad">
+<div class="ipad"><div class="ipad-glass"><div class="ipad-screen"><img class="shot on" src="assets/ipad-horaire.webp?v=24b0c698" width="1440" height="1080" alt="iPad 上 App 的“逐小时”标签页（法语显示）：10 天的温度曲线和降水图表，上方是天气模型列表。" loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-tableau.webp?v=bbebe73e" width="1440" height="1080" alt="表格形式的“逐小时”标签页：每 3 小时一行，包含温度、体感温度、雨、湿度、风、阵风和气压。" loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-risques.webp?v=1774a7bf" width="1440" height="1080" alt="iPad 上的“风险”标签页：八种风险（雨、雷暴、高温、风、寒冷、雪、冰、火灾）的网格，按 0 到 6 评分，覆盖 7 天。" loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-methode.webp?v=48f50cfc" width="1440" height="1080" alt="iPad 上的风险说明：八种风险各自的 0 到 6 等级。" loading="lazy" decoding="async" draggable="false"></div></div></div>
+<div class="chips ipad-chips" role="group" aria-label="选择要显示的 iPad 画面"><button type="button" aria-pressed="true">逐小时：图表</button><button type="button" aria-pressed="false">逐小时：表格</button><button type="button" aria-pressed="false">7 天风险</button><button type="button" aria-pressed="false">0 到 6 的等级</button></div>
+<figcaption class="fine">真实截图，App 以法语显示（支持 13 种语言）。“逐小时”和“风险”标签页仅在 iPad 上提供。</figcaption>
+</figure>
+</div>
+
+<div class="dev-row dev-watch-row rev">
+<div class="dev-copy">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.300" y="6.200" width="11.400" height="11.600" rx="3.400"/><path d="m9.200 6.200.6-3.400h4.400l.6 3.400M9.200 17.800l.6 3.400h4.400l.6-3.400"/><path d="M17.700 10.600H19v2.800h-1.300"/></svg><span>Apple Watch</span></p>
+<h3 class="h-chap">天气与月亮，就在手腕上。</h3>
+<p class="chap-text">三个可滑动的页面，以及一目了然显示天气的表盘。</p>
+<ul class="ticks"><li><b>现在</b>：温度、天气状况、今日最高和最低温、湿度、风和月亮。</li><li><b>7 天</b>：一周预报，含每天的最低和最高温。</li><li><b>Lunaria</b>：今日的真实月亮、月相、周期中的第几天，以及接下来的月相和日期。</li><li><b>表盘</b>：复杂功能，提供行内、圆形、矩形或边角样式。</li><li>城市和单位来自你的 iPhone。App 的 13 种语言也全部支持。</li></ul>
+</div>
+<figure class="dev-fig">
+<div class="watch" role="img" aria-label="显示 Lunaria 页面的 Apple Watch 示意图：月亮。"><i class="w-crown" aria-hidden="true"></i><i class="w-btn" aria-hidden="true"></i>
+<div class="watch-case"><div class="watch-glass"><div class="watch-screen" aria-hidden="true"><img src="assets/moon-full.webp" width="640" height="640" alt="" loading="lazy" decoding="async"><span class="w-dots"><i></i><i></i><i></i></span></div></div></div></div>
+</figure>
+</div>
+
+<div class="dev-foot">
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>在 App Store 下载</span></a>
+<p class="fine">适用于 iOS 17、iPadOS 17 和 watchOS 10 或更高版本。<br>Apple Watch 的图示为简化示意图，并非截图。</p>
+</div>
+</div>
+</section>
+<section class="models sec" id="models" aria-labelledby="models-t">
+<span class="sky-mark" data-sky="storm" style="top:26%" aria-hidden="true"></span><span class="sky-mark" data-sky="storm" style="top:82%" aria-hidden="true"></span>
+<div class="wrap models-grid">
+<div class="models-copy">
+<h2 id="models-t" class="h-sec">天气模型并不总是一致。</h2>
+<p class="lead">每个气象中心都会计算自己的预报。对于明天，它们很相似；对于八天之后，差别就大得多。Liquid Weather 把它们放在同一张图表上，告诉你它们是否一致，并显示预报在每次运行之间是否变化。</p>
+<ul class="legend" aria-label="Modèles"><li data-model="0"><i style="--c:#ffd166"></i><b>AROME</b><span>Météo-France</span></li><li data-model="1"><i style="--c:#ff8fab"></i><b>ARPEGE</b><span>Météo-France</span></li><li data-model="2"><i style="--c:#6fe3c4"></i><b>ICON</b><span>DWD，德国</span></li><li data-model="3"><i style="--c:#8fb8ff"></i><b>GFS</b><span>NOAA，美国</span></li><li data-model="4"><i style="--c:#c9a8ff"></i><b>ECMWF</b><span>欧洲中心</span></li></ul>
+</div>
+<figure class="chart glass" id="chart" data-colors="#ffd166,#ff8fab,#6fe3c4,#8fb8ff,#c9a8ff" data-in="{n} 天后" data-in1="1 天后" data-now="现在" data-agree="低|一般|好|很好">
+<svg class="chart-svg" viewBox="0 0 800 420" role="img" aria-label="示意图：五条预报曲线随时间逐渐分开" preserveAspectRatio="xMidYMid meet"></svg>
+<div class="chart-axis" aria-hidden="true"><span>现在</span><span>+3 d</span><span>+6 d</span><span>+10 d</span></div>
+<div class="chart-ui">
+<div class="ctl"><label for="horizon">提前多久？</label><output id="horizon-out" for="horizon">现在</output>
+<input id="horizon" type="range" min="0" max="100" value="6" step="1"></div>
+<div class="meter" aria-live="polite"><span class="meter-label">模型一致性</span><span class="meter-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b class="meter-val">很好</b></div>
+</div>
+<figcaption>示意图：App 的 14 个模型中的 5 个，曲线仅为示例，并非预报。</figcaption>
+</figure>
+</div>
+</section>
+<section class="feat sec" id="features" aria-labelledby="feat-t">
+<span class="sky-mark" data-sky="snow" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="snow" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="feat-t" class="h-sec">你需要的都有，不需要的都没有。</h2><p class="lead">一款 App，帮你看懂现在的天气、即将到来的天气，以及预报有多可靠。</p></header>
+<ul class="toc">
+<li class="toc-row"><h3>专业级预报</h3><div class="toc-body"><p>逐小时预报，最长 10 天：温度、体感温度、风、阵风、湿度、气压、紫外线、降水。轻点任意数值即可查看详情。</p></div></li>
+<li class="toc-row"><h3>预警与风险</h3><div class="toc-body"><p>你所在地区的 MeteoAlarm 官方预警、实用通知，以及一眼就能看懂的风险指标。</p><div class="levels" aria-hidden="true"><span class="lv lv0">绿色</span><span class="lv lv1">黄色</span><span class="lv lv2">橙色</span><span class="lv lv3">红色</span></div></div></li>
+<li class="toc-row"><h3>从天空到山巅</h3><div class="toc-body"><ul class="tags"><li>山地与降雪</li><li>海洋</li><li>紫外线指数</li><li>空气质量</li><li>花粉</li><li>太阳</li><li>气压</li><li>季节展望</li><li>林火风险 (EFFIS)</li><li>闪电（卫星）</li></ul></div></li>
+<li class="toc-row"><h3>用你的语言</h3><div class="toc-body"><ul class="langs"><li lang="fr">Français</li><li lang="en">English</li><li lang="de">Deutsch</li><li lang="es">Español</li><li lang="it">Italiano</li><li lang="pt">Português</li><li lang="nl">Nederlands</li><li lang="tr">Türkçe</li><li lang="ru">Русский</li><li lang="ar" dir="rtl">العربية</li><li lang="zh-Hans">简体中文</li><li lang="ja">日本語</li><li lang="ko">한국어</li></ul><p>整个 App 支持 13 种语言。</p></div></li>
+<li class="toc-row"><h3>指尖下的流畅</h3><div class="toc-body"><p>为 iOS 打造的液态玻璃界面：处处有响应，处处有动效，毫不杂乱。</p></div></li>
+<li class="toc-row"><h3>无论你在哪里</h3><div class="toc-body"><p>iPhone、iPad、Apple Watch。主屏幕和锁定屏幕小组件、复杂功能，以及 iPad 上的风险面板。</p><ul class="tags"><li>iPhone</li><li>iPad</li><li>Apple Watch</li><li>小组件</li><li>复杂功能</li></ul><p><a class="btn btn-glass" href="#appareils">查看 iPad 和 Apple Watch</a></p></div></li>
+</ul>
+</div>
+</section>
+<section class="newsec sec" id="news" aria-labelledby="news-t">
+<span class="sky-mark" data-sky="drizzle" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="drizzle" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head sec-head-row"><div><h2 id="news-t" class="h-sec">天气新闻</h2><p class="lead">天空正在发生什么，用简单的话讲清楚。</p></div>
+<a class="btn btn-glass" href="actualites-zh.html">全部新闻</a></header>
+<div class="rail" id="news-rail" data-lang="zh-Hans" data-page="actualites-zh.html" data-error="文章暂时无法加载，请稍后再试。"><p class="rail-msg">正在加载文章…</p></div>
+<noscript><p class="rail-msg">此处的新闻需要 JavaScript。你也可以在“新闻”页面阅读。</p></noscript>
+</div>
+</section>
+<section class="soon sec" id="soon" aria-labelledby="soon-t">
+<span class="sky-mark" data-sky="fog" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="fog" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="soon-t" class="h-sec">新功能</h2><p class="lead">污染地图和预警地图已在 App 中提供。Ask Liquid 将在今年晚些时候变得更精准。</p></header>
+<div class="soon-grid">
+<article class="soon-card soon-a glass">
+<p class="when">已在 App 中</p>
+<h3>污染地图与预警地图</h3>
+<div class="soon-text"><p>MeteoAlarm 预警地图按区域显示全欧洲的官方天气预警，从绿色到红色。</p><p>污染地图根据 Copernicus CAMS 数据，以欧洲指数显示空气质量。放大后会更精细。</p></div>
+<div class="soon-shots">
+<figure><img src="actualites/2026-10-27-cartes-pollution-vigilance-apple-pcc/images/fig1.jpg" width="900" height="1605" loading="lazy" decoding="async" alt="“地图”标签页中的预警地图。"><figcaption>“地图”标签页中的预警地图。</figcaption></figure>
+<figure><img src="actualites/2026-10-27-cartes-pollution-vigilance-apple-pcc/images/fig2.jpg" width="900" height="1635" loading="lazy" decoding="async" alt="污染地图：欧洲空气质量指数。"><figcaption>污染地图：欧洲空气质量指数。</figcaption></figure>
+</div>
+</article>
+<article class="soon-card soon-b glass">
+<p class="when">今年晚些时候</p>
+<h3>Ask Liquid 与 Apple Private Cloud Compute</h3>
+<div class="soon-text"><p>联网时，Ask Liquid 将依托更强大的模型：一次处理更多信息，回答更好、更精准。离线时，它会继续使用 iPhone 上的模型。</p><p>据 Apple 介绍，这项服务旨在保护隐私：请求中的数据在给出回答后既不会被存储，也不会被保留。</p></div>
+</article>
+</div>
+</div>
+</section>
+<section class="privsec sec" id="privacy" aria-labelledby="priv-t">
+<span class="sky-mark" data-sky="cirrus" style="top:12%" aria-hidden="true"></span><span class="sky-mark" data-sky="cirrus" style="top:88%" aria-hidden="true"></span>
+<div class="wrap">
+<h2 id="priv-t" class="h-sec">你的天气，只属于你。</h2>
+<div class="priv-cols">
+<div><h3>无需账户</h3><p>无需注册，无需登录：打开即用。</p></div>
+<div><h3>无广告，无追踪</h3><p>没有广告，也没有自己的广告追踪系统。</p></div>
+<div><h3>定位可选</h3><p>允许定位以获取本地天气，或直接选择一个城市。一切由你掌控。</p></div>
+</div>
+<p class="priv-link"><a class="btn btn-glass" href="privacy-zh.html">阅读隐私政策</a></p>
+<div class="hood">
+<div class="hood-copy"><h3 class="h-sub">直接来自源头。</h3><p>地图直接读取 Météo-France、DWD 和 NOAA 的开放文件，并在你的设备上解码。你和官方数据之间没有任何 Liquid Weather 服务器。</p></div>
+<ol class="pipe" aria-label="从官方文件到你的地图，不经过 Liquid Weather 服务器"><li>Météo-France, DWD, NOAA</li><li>开放的 GRIB2 文件</li><li>在你的 iPhone 上解码</li><li>你的地图，即刻呈现</li></ol>
+</div>
+</div>
+</section>
+<section class="faq sec" id="faq" aria-labelledby="faq-t">
+<span class="sky-mark" data-sky="golden" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="golden" style="top:80%" aria-hidden="true"></span>
+<div class="wrap faq-wrap"><h2 id="faq-t" class="h-sec">常见问题。</h2><div class="faq-list"><details><summary>Liquid Weather 是免费的吗？</summary><p>是的。App 免费，无广告，无订阅。</p></details><details><summary>数据来自哪里？</summary><p>预报来自 Open-Meteo。地图直接读取 Météo-France（AROME、ARPEGE）、DWD（ICON）和 NOAA（GFS）的开放数据。月亮在设备上计算；闪电来自 EUMETSAT 卫星；预警来自 MeteoAlarm；林火风险来自 Copernicus EFFIS。</p></details><details><summary>这些地图是雷达图吗？</summary><p>不是，App 中也明确说明：它们是模型预报，而非雷达观测。只有闪电图层是卫星观测。</p></details><details><summary>支持哪些设备？</summary><p>iPhone（iOS 17 或更高版本）、iPad（iPadOS 17 或更高版本）和 Apple Watch（watchOS 10 或更高版本）。摘要和 AI 助手可在支持 Apple 智能的设备上使用。</p></details><details><summary>必须开启定位吗？</summary><p>不必。定位是可选的：你可以手动选择城市，并随时在 iOS“设置”中更改权限。</p></details><details><summary>如何联系你们？</summary><p>发送邮件至 <a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a>，或通过“支持”页面联系。我们会阅读每一封。</p></details></div></div>
+</section>
+<section class="finale sec" id="soutenir" aria-labelledby="cta-t">
+<span class="sky-mark" data-sky="aurora" style="top:22%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:100%" aria-hidden="true"></span>
+<div class="wrap">
+<div class="finale-cta"><h2 id="cta-t" class="h-sec">准备好换个方式看天空了吗？</h2>
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>在 App Store 下载</span></a></div>
+<div class="coffee glass">
+<div class="cup" aria-hidden="true"><svg viewBox="0 0 120 120"><g class="steam"><path d="M44 40c-6-8 6-12 0-22"/><path d="M60 40c-6-8 6-12 0-22"/><path d="M76 40c-6-8 6-12 0-22"/></g><path class="cup-body" d="M24 52h64v26a28 28 0 0 1-28 28h-8a28 28 0 0 1-28-28z"/><path class="cup-handle" d="M88 58h6a12 12 0 0 1 0 24h-6"/><path class="cup-saucer" d="M18 112h76"/></svg></div>
+<div class="coffee-copy"><h3>Liquid Weather 免费，无广告，无订阅。</h3><p>如果你喜欢它，可以请我喝杯咖啡。这能帮助我继续把 App 做得更好。</p>
+<p class="coffee-cta"><a class="btn btn-coffee btn-lg" href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v2M12 2.5v2"/></svg><span>请我喝杯咖啡</span></a></p>
+<p class="fine">链接将打开 Buy Me a Coffee。</p></div>
+</div>
+<div class="contact">
+<div><h3>有问题、想法或遇到故障？</h3><p>给我们写信，我们会阅读每一封。</p></div>
+<div class="contact-actions"><a class="btn btn-glass btn-lg" href="mailto:supportliquidweatherapp@gmail.com?subject=Liquid%20Weather%20%E2%80%94%20Support"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>邮件支持</span></a>
+<p class="mail"><a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a></p>
+<p class="fine"><a href="support-zh.html">支持页面</a></p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div class="foot-brand"><a class="brand" href="index-zh.html"><img src="assets/icon.png" width="40" height="40" alt=""><span>Liquid Weather</span></a><p>液态玻璃里的天气。</p></div>
+<nav aria-label="链接"><h2>链接</h2><ul>
+<li><a href="index-zh.html">首页</a></li>
+<li><a href="actualites-zh.html">新闻</a></li>
+<li><a href="privacy-zh.html">隐私</a></li>
+<li><a href="support-zh.html">支持</a></li>
+<li><a href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener">App Store</a></li>
+<li><a href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener">请我喝杯咖啡</a></li></ul></nav>
+<div><h2>联系</h2><ul><li><a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a></li><li>网站： <a href="https://christopherjacquescj.github.io/liquid-weather-site/">christopherjacquescj.github.io/liquid-weather-site</a></li></ul></div>
+</div>
+<!--foot-langs--><nav class="wrap foot-langs" aria-label="语言"><ul><li><a href="index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="index-en.html" lang="en" hreflang="en">English</a></li><li><a href="index-de.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="index-es.html" lang="es" hreflang="es">Español</a></li><li><a href="index-it.html" lang="it" hreflang="it">Italiano</a></li><li><a href="index-pt.html" lang="pt" hreflang="pt">Português</a></li><li><a href="index-nl.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="index-tr.html" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="index-ru.html" lang="ru" hreflang="ru">Русский</a></li><li><a href="index-ar.html" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a></li><li><a href="index-ja.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="index-ko.html" lang="ko" hreflang="ko">한국어</a></li></ul></nav><!--/foot-langs-->
+<p class="wrap legal">© 2026 Liquid Weather。数据：Open-Meteo、Météo-France (Licence Ouverte 2.0)、DWD、NOAA、ECMWF、EUMETSAT、MeteoAlarm、Copernicus。这些机构并未赞助或认可 Liquid Weather。所示画面均为 App 的真实截图（数据为截图当天）。</p>
+</footer>
+<button type="button" class="sky-pause glass" aria-pressed="false" data-label-pause="暂停动态天空" data-label-play="播放动态天空" aria-label="暂停动态天空"><span class="i-pause"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M9 5v14M15 5v14"/></svg></span><span class="i-play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 5.500v13l10.500-6.500z"/></svg></span></button>
+<script src="js/sky.js?v=c0dda4a7" defer></script>
+<script src="js/fx.js?v=f9a43b85" defer></script>
+<script src="js/site.js?v=93370cf4" defer></script>
+<script src="js/home.js?v=a0a8ec8b" defer></script>
+
+</body></html>

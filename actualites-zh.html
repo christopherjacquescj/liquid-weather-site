@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-Hans" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050a22">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>天气新闻 — Liquid Weather</title>
+<meta name="description" content="Liquid Weather 天气新闻：季节、气候、预警、气旋。简单易懂的解读，提供 7 种语言。">
+<link rel="canonical" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-zh.html">
+<link rel="alternate" hreflang="fr" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites.html">
+<link rel="alternate" hreflang="en" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-en.html">
+<link rel="alternate" hreflang="de" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-de.html">
+<link rel="alternate" hreflang="es" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-es.html">
+<link rel="alternate" hreflang="it" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-it.html">
+<link rel="alternate" hreflang="pt" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-pt.html">
+<link rel="alternate" hreflang="nl" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-nl.html">
+<link rel="alternate" hreflang="tr" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-tr.html">
+<link rel="alternate" hreflang="ru" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-ru.html">
+<link rel="alternate" hreflang="ar" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-ar.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-zh.html">
+<link rel="alternate" hreflang="ja" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-ja.html">
+<link rel="alternate" hreflang="ko" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://christopherjacquescj.github.io/liquid-weather-site/actualites.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liquid Weather">
+<meta property="og:title" content="天气新闻 — Liquid Weather">
+<meta property="og:description" content="Liquid Weather 天气新闻：季节、气候、预警、气旋。简单易懂的解读，提供 7 种语言。">
+<meta property="og:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<meta property="og:url" content="https://christopherjacquescj.github.io/liquid-weather-site/actualites-zh.html">
+<meta property="og:locale" content="zh_CN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1fabf8d7">
+<script>document.documentElement.className='js'</script>
+</head>
+<body class="page-news page-text">
+<a class="skip" href="#main">跳到正文</a>
+<div class="sky" aria-hidden="true"><canvas id="sky"></canvas><div class="moon" id="moon"><img src="assets/moon-full.webp?v=46697ee9" alt="" width="640" height="640" decoding="async"></div></div><div class="sky-scrim" aria-hidden="true"></div><canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<header class="nav" id="top">
+<div class="nav-in glass">
+<a class="brand" href="index-zh.html" aria-label="Liquid Weather"><img src="assets/icon.png" width="34" height="34" alt=""><span>Liquid Weather</span></a>
+<nav class="links" id="menu" aria-label="主导航">
+<a href="index-zh.html#app">App</a>
+<a href="actualites-zh.html" aria-current="page">新闻</a>
+<a href="privacy-zh.html">隐私</a>
+<a href="support-zh.html">支持</a>
+<!--lang--><label class="lang-pick"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="lang-cur" aria-hidden="true"><span class="lang-name">简体中文</span><span class="lang-code">ZH</span></span><svg class="lang-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg><select class="lang-sel" aria-label="语言" autocomplete="off"><option value="actualites.html" lang="fr">Français</option><option value="actualites-en.html" lang="en">English</option><option value="actualites-de.html" lang="de">Deutsch</option><option value="actualites-es.html" lang="es">Español</option><option value="actualites-it.html" lang="it">Italiano</option><option value="actualites-pt.html" lang="pt">Português</option><option value="actualites-nl.html" lang="nl">Nederlands</option><option value="actualites-tr.html" lang="tr">Türkçe</option><option value="actualites-ru.html" lang="ru">Русский</option><option value="actualites-ar.html" lang="ar">العربية</option><option value="actualites-zh.html" lang="zh-Hans" selected>简体中文</option><option value="actualites-ja.html" lang="ja">日本語</option><option value="actualites-ko.html" lang="ko">한국어</option></select></label><!--/lang-->
+</nav>
+<div class="nav-cta">
+<a class="btn btn-coffee" href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener" aria-label="请我喝杯咖啡（Buy Me a Coffee，新标签页）"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v2M12 2.5v2"/></svg><span class="long">请我喝杯咖啡</span><span class="short" aria-hidden="true">咖啡</span></a>
+<a class="btn btn-store" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener" aria-label="在 App Store 下载 Liquid Weather（新标签页）"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>App Store</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="菜单"><span></span></button>
+</div>
+</div>
+</header>
+<!--fit--><script>(function(){var n=document.querySelector(".nav"),i=n&&n.querySelector(".nav-in");if(!i)return;function f(){var k;for(k=1;k<7;k++)n.classList.remove("fit"+k);for(k=1;k<7&&i.scrollWidth>i.clientWidth+1;k++)n.classList.add("fit"+k)}window.LWfitNav=f;f()})()</script><!--/fit-->
+<main id="main" class="np">
+<div class="wrap">
+<div id="np-list-view">
+<header class="np-head"><h1>新闻</h1><p class="lead">天空正在发生什么，用简单的话讲清楚。文章提供 7 种语言，此处以英文显示。</p></header>
+<div id="np-controls" class="np-controls"></div>
+<div id="np-bar" class="np-bar"><p class="np-count" id="np-count" aria-live="polite"></p></div>
+<div id="np-list" class="np-list"><p class="rail-msg">正在加载文章…</p></div>
+<nav id="np-pages" class="np-pages" aria-label="页码" hidden></nav>
+</div>
+<article id="np-reader" class="reader" hidden></article>
+<noscript><p class="rail-msg">此处的新闻需要 JavaScript。你也可以在“新闻”页面阅读。</p></noscript>
+</div>
+<script type="application/json" id="lw-news-cfg">{"np_search":"搜索文章","np_all":"全部","np_count_one":"{n} 篇文章","np_count_many":"{n} 篇文章","np_none":"没有匹配的文章。","np_back":"全部新闻","np_read":"阅读文章","np_source":"来源","np_photo":"图片","np_share":"分享","np_copied":"链接已复制","np_more":"继续阅读","np_lang":"文章语言","np_licence":"许可","np_notfound":"这篇文章不存在。","np_notfound_p":"它可能已被移动。以下是最新新闻。","np_updated":"发布于","np_pd":"公有领域","news_error":"文章暂时无法加载，请稍后再试。","np_title":"天气新闻 — Liquid Weather","nav_news":"新闻","np_period":"时间范围","np_p_week":"7 天","np_p_month":"30 天","np_p_quarter":"3 个月","np_p_year":"今年","np_type":"类型","np_all_types":"所有类型","np_newest":"最新","np_oldest":"最早","np_clear":"清除搜索","np_reset":"清除筛选","np_prev":"上一页","np_next":"下一页","np_pages":"页码","np_page":"第 {n} 页","lang":"zh-Hans","page":"actualites-zh.html","other":"actualites.html"}</script>
+</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div class="foot-brand"><a class="brand" href="index-zh.html"><img src="assets/icon.png" width="40" height="40" alt=""><span>Liquid Weather</span></a><p>液态玻璃里的天气。</p></div>
+<nav aria-label="链接"><h2>链接</h2><ul>
+<li><a href="index-zh.html">首页</a></li>
+<li><a href="actualites-zh.html">新闻</a></li>
+<li><a href="privacy-zh.html">隐私</a></li>
+<li><a href="support-zh.html">支持</a></li>
+<li><a href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener">App Store</a></li>
+<li><a href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener">请我喝杯咖啡</a></li></ul></nav>
+<div><h2>联系</h2><ul><li><a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a></li><li>网站： <a href="https://christopherjacquescj.github.io/liquid-weather-site/">christopherjacquescj.github.io/liquid-weather-site</a></li></ul></div>
+</div>
+<!--foot-langs--><nav class="wrap foot-langs" aria-label="语言"><ul><li><a href="actualites.html" lang="fr" hreflang="fr">Français</a></li><li><a href="actualites-en.html" lang="en" hreflang="en">English</a></li><li><a href="actualites-de.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="actualites-es.html" lang="es" hreflang="es">Español</a></li><li><a href="actualites-it.html" lang="it" hreflang="it">Italiano</a></li><li><a href="actualites-pt.html" lang="pt" hreflang="pt">Português</a></li><li><a href="actualites-nl.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="actualites-tr.html" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="actualites-ru.html" lang="ru" hreflang="ru">Русский</a></li><li><a href="actualites-ar.html" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="actualites-zh.html" lang="zh-Hans" hreflang="zh-Hans" aria-current="page">简体中文</a></li><li><a href="actualites-ja.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="actualites-ko.html" lang="ko" hreflang="ko">한국어</a></li></ul></nav><!--/foot-langs-->
+<p class="wrap legal">© 2026 Liquid Weather。数据：Open-Meteo、Météo-France (Licence Ouverte 2.0)、DWD、NOAA、ECMWF、EUMETSAT、MeteoAlarm、Copernicus。这些机构并未赞助或认可 Liquid Weather。所示画面均为 App 的真实截图（数据为截图当天）。</p>
+</footer>
+<button type="button" class="sky-pause glass" aria-pressed="false" data-label-pause="暂停动态天空" data-label-play="播放动态天空" aria-label="暂停动态天空"><span class="i-pause"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M9 5v14M15 5v14"/></svg></span><span class="i-play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 5.500v13l10.500-6.500z"/></svg></span></button>
+<script src="js/sky.js?v=c0dda4a7" defer></script>
+<script src="js/fx.js?v=f9a43b85" defer></script>
+<script src="js/site.js?v=93370cf4" defer></script>
+<script src="js/news.js?v=fa5051a6" defer></script>
+
+</body></html>

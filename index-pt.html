@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050a22">
+<meta name="color-scheme" content="dark">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Liquid Weather — O tempo em vidro líquido para iPhone, iPad e Apple Watch</title>
+<meta name="description" content="O Liquid Weather compara até 14 modelos meteorológicos (AROME, ICON, ARPEGE, GFS, ECMWF…): previsões hora a hora, mapas HD animados, avisos oficiais, a Lua e um assistente de IA. No iPhone, iPad e Apple Watch. Grátis, sem anúncios.">
+<link rel="canonical" href="https://christopherjacquescj.github.io/liquid-weather-site/index-pt.html">
+<link rel="alternate" hreflang="fr" href="https://christopherjacquescj.github.io/liquid-weather-site/">
+<link rel="alternate" hreflang="en" href="https://christopherjacquescj.github.io/liquid-weather-site/index-en.html">
+<link rel="alternate" hreflang="de" href="https://christopherjacquescj.github.io/liquid-weather-site/index-de.html">
+<link rel="alternate" hreflang="es" href="https://christopherjacquescj.github.io/liquid-weather-site/index-es.html">
+<link rel="alternate" hreflang="it" href="https://christopherjacquescj.github.io/liquid-weather-site/index-it.html">
+<link rel="alternate" hreflang="pt" href="https://christopherjacquescj.github.io/liquid-weather-site/index-pt.html">
+<link rel="alternate" hreflang="nl" href="https://christopherjacquescj.github.io/liquid-weather-site/index-nl.html">
+<link rel="alternate" hreflang="tr" href="https://christopherjacquescj.github.io/liquid-weather-site/index-tr.html">
+<link rel="alternate" hreflang="ru" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ru.html">
+<link rel="alternate" hreflang="ar" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ar.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://christopherjacquescj.github.io/liquid-weather-site/index-zh.html">
+<link rel="alternate" hreflang="ja" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ja.html">
+<link rel="alternate" hreflang="ko" href="https://christopherjacquescj.github.io/liquid-weather-site/index-ko.html">
+<link rel="alternate" hreflang="x-default" href="https://christopherjacquescj.github.io/liquid-weather-site/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Liquid Weather">
+<meta property="og:title" content="Liquid Weather — O tempo em vidro líquido para iPhone, iPad e Apple Watch">
+<meta property="og:description" content="O Liquid Weather compara até 14 modelos meteorológicos (AROME, ICON, ARPEGE, GFS, ECMWF…): previsões hora a hora, mapas HD animados, avisos oficiais, a Lua e um assistente de IA. No iPhone, iPad e Apple Watch. Grátis, sem anúncios.">
+<meta property="og:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<meta property="og:url" content="https://christopherjacquescj.github.io/liquid-weather-site/index-pt.html">
+<meta property="og:locale" content="pt_PT">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://christopherjacquescj.github.io/liquid-weather-site/assets/og.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?v=1fabf8d7">
+<script>document.documentElement.className='js'</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"Liquid Weather","operatingSystem":"iOS, iPadOS, watchOS","applicationCategory":"WeatherApplication","description":"O Liquid Weather compara até 14 modelos meteorológicos (AROME, ICON, ARPEGE, GFS, ECMWF…): previsões hora a hora, mapas HD animados, avisos oficiais, a Lua e um assistente de IA. No iPhone, iPad e Apple Watch. Grátis, sem anúncios.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":["fr","en","de","es","it","pt","nl","tr","ru","ar","zh-Hans","ja","ko"],"url":"https://christopherjacquescj.github.io/liquid-weather-site/index-pt.html"}</script>
+</head>
+<body class="page-home ">
+<a class="skip" href="#main">Ir para o conteúdo</a>
+<div class="sky" aria-hidden="true"><canvas id="sky"></canvas><div class="moon" id="moon"><img src="assets/moon-full.webp?v=46697ee9" alt="" width="640" height="640" decoding="async"></div></div><div class="sky-scrim" aria-hidden="true"></div><canvas id="fx" class="fx" aria-hidden="true"></canvas>
+<header class="nav" id="top">
+<div class="nav-in glass">
+<a class="brand" href="index-pt.html" aria-label="Liquid Weather"><img src="assets/icon.png" width="34" height="34" alt=""><span>Liquid Weather</span></a>
+<nav class="links" id="menu" aria-label="Navegação principal">
+<a href="#app">A app</a>
+<a href="actualites-pt.html">Notícias</a>
+<a href="privacy-pt.html">Privacidade</a>
+<a href="support-pt.html">Suporte</a>
+<!--lang--><label class="lang-pick"><svg class="lang-globe" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg><span class="lang-cur" aria-hidden="true"><span class="lang-name">Português</span><span class="lang-code">PT</span></span><svg class="lang-chev" viewBox="0 0 12 8" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 1.5 6 6l4.5-4.5"/></svg><select class="lang-sel" aria-label="Idioma" autocomplete="off"><option value="index.html" lang="fr">Français</option><option value="index-en.html" lang="en">English</option><option value="index-de.html" lang="de">Deutsch</option><option value="index-es.html" lang="es">Español</option><option value="index-it.html" lang="it">Italiano</option><option value="index-pt.html" lang="pt" selected>Português</option><option value="index-nl.html" lang="nl">Nederlands</option><option value="index-tr.html" lang="tr">Türkçe</option><option value="index-ru.html" lang="ru">Русский</option><option value="index-ar.html" lang="ar">العربية</option><option value="index-zh.html" lang="zh-Hans">简体中文</option><option value="index-ja.html" lang="ja">日本語</option><option value="index-ko.html" lang="ko">한국어</option></select></label><!--/lang-->
+</nav>
+<div class="nav-cta">
+<a class="btn btn-coffee" href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener" aria-label="Pague-me um café (Buy Me a Coffee, novo separador)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v2M12 2.5v2"/></svg><span class="long">Pague-me um café</span><span class="short" aria-hidden="true">Café</span></a>
+<a class="btn btn-store" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener" aria-label="Descarregar o Liquid Weather na App Store (novo separador)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>App Store</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+</div>
+</div>
+</header>
+<!--fit--><script>(function(){var n=document.querySelector(".nav"),i=n&&n.querySelector(".nav-in");if(!i)return;function f(){var k;for(k=1;k<7;k++)n.classList.remove("fit"+k);for(k=1;k<7&&i.scrollWidth>i.clientWidth+1;k++)n.classList.add("fit"+k)}window.LWfitNav=f;f()})()</script><!--/fit-->
+<main id="main">
+<section class="tour" id="app" aria-label="Visita guiada à app">
+<span class="sky-mark" data-sky="now" style="top:0%" aria-hidden="true"></span><span class="sky-mark" data-sky="now" style="top:14%" aria-hidden="true"></span><span class="sky-mark" data-sky="fair" style="top:28%" aria-hidden="true"></span><span class="sky-mark" data-sky="fair" style="top:62%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:80%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:100%" aria-hidden="true"></span>
+<div class="tour-stage">
+<div class="tour-copy">
+<article class="chap chap-hero" data-chap="0">
+<h1 class="h-hero">Veja o céu a chegar.</h1>
+<p class="lead">O Liquid Weather reúne os melhores modelos meteorológicos do mundo numa interface em vidro líquido. Grátis, sem anúncios, sem subscrição, em 13 idiomas, com 10 dias de previsão hora a hora.</p>
+<div class="cta">
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>Descarregar na App Store</span></a>
+<a class="btn btn-glass btn-lg" href="#c-home" data-go="1">Descobrir a app</a>
+</div>
+<div class="devs"><p class="devs-on">Disponível em</p><ul aria-label="Dispositivos compatíveis"><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.800" y="2.500" width="10.400" height="19" rx="2.800"/><path d="M10.300 18.600h3.400"/></svg><span>iPhone</span></a></li><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="2.800" y="4.500" width="18.400" height="15" rx="2.600"/><path d="M10.500 17.100h3"/></svg><span>iPad</span></a></li><li><a href="#appareils"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.300" y="6.200" width="11.400" height="11.600" rx="3.400"/><path d="m9.200 6.200.6-3.400h4.400l.6 3.400M9.200 17.800l.6 3.400h4.400l.6-3.400"/><path d="M17.700 10.600H19v2.800h-1.300"/></svg><span>Apple Watch</span></a></li></ul></div>
+</article>
+<article class="chap panel" data-chap="1" data-tab="home" id="c-home" aria-labelledby="c-home-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M3.500 11 12 4l8.500 7"/><path d="M5.500 9.500V20h13V9.500"/><path d="M10 20v-5.500h4V20"/></svg><span>Início</span></p>
+<h2 id="c-home-t" class="h-chap">O seu céu num relance</h2>
+<p class="chap-text">Um cartão de céu vivo: nuvens, chuva, neve, trovoadas, a Lua. Depois, tudo o que importa, de cima a baixo.</p>
+<ul class="ticks"><li>Um resumo escrito pela IA no dispositivo a partir da previsão real</li><li>Nascer e pôr do sol, previsão hora a hora</li><li>Temperatura, vento, humidade, visibilidade, nebulosidade, desvio face ao normal</li><li>Probabilidade de precipitação, qualidade do ar, riscos meteorológicos, pressão, bússola do vento, pólen</li><li>Toque em qualquer cartão para ver o detalhe completo</li></ul>
+
+</article><article class="chap panel" data-chap="2" data-tab="forecast" id="c-forecast" aria-labelledby="c-forecast-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="3.500" y="5" width="17" height="15.500" rx="3"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg><span>Previsão</span></p>
+<h2 id="c-forecast-t" class="h-chap">Até 10 dias, hora a hora</h2>
+<p class="chap-text">Cada variável tem o seu gráfico: temperatura, precipitação, vento, UV, pressão… com um cursor para ler o valor exato.</p>
+<ul class="ticks"><li>Previsões até 10 dias e uma vista hora a hora</li><li>Gráficos que pode arrastar, com leitura imediata</li><li>Dois modos de visualização: o essencial ou todo o detalhe</li></ul>
+<div class="chips" role="group" aria-label="Vista" data-chips="forecast"><button type="button" aria-pressed="true">Températures</button><button type="button" aria-pressed="false">Précipitations</button></div>
+</article><article class="chap panel" data-chap="3" data-tab="compare" id="c-compare" aria-labelledby="c-compare-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg><span>Comparar</span></p>
+<h2 id="c-compare-t" class="h-chap">Até 14 modelos, num relance</h2>
+<p class="chap-text">AROME, ICON, ARPEGE, GFS, ECMWF, UKMO e muitos mais, lado a lado: concordância, discordância e como a previsão muda de uma execução para a seguinte.</p>
+<ul class="ticks"><li>Todos os modelos no mesmo gráfico</li><li>Uma classificação de modelos e um índice de concordância</li><li>Análise das execuções anteriores: a previsão muda?</li></ul>
+<div class="chips" role="group" aria-label="Vista" data-chips="compare"><button type="button" aria-pressed="true">Résumé</button><button type="button" aria-pressed="false">Quelques Nuages</button><button type="button" aria-pressed="false">Thermomètre</button></div>
+</article><article class="chap panel" data-chap="4" data-tab="maps" id="c-maps" aria-labelledby="c-maps-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="m3.500 6.500 5.500-2 6 2.500 5.500-2v13l-5.500 2-6-2.500-5.500 2z"/><path d="M9 4.500v13M15 7v13"/></svg><span>Mapas</span></p>
+<h2 id="c-maps-t" class="h-chap">O céu em movimento</h2>
+<p class="chap-text">Temperatura, chuva, vento, nuvens, neve, trovoadas, animados hora a hora. O modelo mais fino é escolhido conforme o zoom: AROME HD sobre França.</p>
+<ul class="ticks"><li>Camadas: temperatura, chuva, vento, rajadas, nuvens, neve…</li><li>Cursor de tempo e animação fluida</li><li>Dados oficiais descodificados no dispositivo, sem servidor</li></ul>
+<div class="chips" role="group" aria-label="Camadas do mapa" data-chips="maps"><button type="button" aria-pressed="true">Température</button><button type="button" aria-pressed="false">Précipitations</button><button type="button" aria-pressed="false">Vent</button><button type="button" aria-pressed="false">Nuages</button><button type="button" aria-pressed="false">Cumul neige</button></div>
+</article><article class="chap panel" data-chap="5" data-tab="moon" id="c-moon" aria-labelledby="c-moon-t">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M19.500 14A8 8 0 0 1 10 4.500 8 8 0 1 0 19.500 14z"/><path d="M17 3.500v3M15.500 5h3"/></svg><span>Lunaria</span></p>
+<h2 id="c-moon-t" class="h-chap">A Lua, calculada</h2>
+<p class="chap-text">Fases reais, nascer e pôr da Lua, eclipses: tudo vem de efemérides, com uma Lua real que muda de fase.</p>
+<ul class="ticks"><li>Fase e iluminação de hoje</li><li>Nascer, pôr e culminação da Lua</li><li>Calendário lunar</li></ul>
+<p class="moon-live" data-moon-names="Lua nova|Lua crescente|Quarto crescente|Gibosa crescente|Lua cheia|Gibosa minguante|Quarto minguante|Lua minguante" data-moon-tpl="Hoje: {name}, cerca de {pct}% iluminada." hidden></p>
+</article>
+</div>
+<div class="tour-phone">
+<div class="phone" id="phone">
+<div class="phone-body"><i class="hw l act"></i><i class="hw l vup"></i><i class="hw l vdn"></i><i class="hw r pwr"></i><i class="hw r cam"></i><div class="phone-glass"><div class="screen" id="screen" role="img" aria-label="Ecrã do Liquid Weather"><i class="island"></i>
+<div class="layer is-on" data-tab="home"><div class="page-clip"><div class="page"><img src="assets/home.webp?v=6bb90a4e" width="660" height="4438" alt="" decoding="async" fetchpriority="high"></div></div>
+<img class="ov top" src="assets/home-top.webp?v=c00883e1" width="660" height="170" alt=""><img class="ov bot" src="assets/home-tab.webp?v=7573b491" width="660" height="154" alt=""></div>
+</div></div></div>
+</div>
+<p class="phone-note">Capturas reais da app, mostradas em francês (13 idiomas disponíveis). Dados do dia da captura.</p>
+</div>
+<ol class="tour-dots" aria-label="Capítulos da visita">
+<li><a href="#app" data-go="0" aria-label="Veja o céu a chegar."><span></span></a></li>
+<li><a href="#c-home" data-go="1" aria-label="Início"><span></span></a></li><li><a href="#c-forecast" data-go="2" aria-label="Previsão"><span></span></a></li><li><a href="#c-compare" data-go="3" aria-label="Comparar"><span></span></a></li><li><a href="#c-maps" data-go="4" aria-label="Mapas"><span></span></a></li><li><a href="#c-moon" data-go="5" aria-label="Lunaria"><span></span></a></li>
+</ol>
+</div>
+<script type="application/json" id="tour-data">{"screen":[660,1434],"hots":{"home":[5.682,91.736,19.318,5.649],"forecast":[23.0,91.736,19.318,5.649],"compare":[40.341,91.736,19.318,5.649],"maps":[57.682,91.736,19.318,5.649],"moon":[75.0,91.736,19.318,5.649]},"tabs":[{"id":"home","ratio":6.7242,"layers":[{"img":"assets/home.webp?v=6bb90a4e"}],"top":"assets/home-top.webp?v=c00883e1","bot":"assets/home-tab.webp?v=7573b491"},{"id":"forecast","ratio":7.25,"layers":[{"img":"assets/forecast-s0.webp?v=8556e8db","label":"Températures"},{"img":"assets/forecast-s1.webp?v=844b7ecc","label":"Précipitations"}],"top":"assets/forecast-top.webp?v=76a5504a","bot":"assets/forecast-tab.webp?v=e1511aac"},{"id":"compare","ratio":7.4636,"layers":[{"img":"assets/compare-s0.webp?v=650786d1","label":"Résumé"},{"img":"assets/compare-s1.webp?v=205d80a4","label":"Quelques Nuages"},{"img":"assets/compare-s2.webp?v=34c7e37e","label":"Thermomètre"}],"top":"assets/compare-top.webp?v=ca91ea26","bot":"assets/compare-tab.webp?v=a3e1572a"},{"id":"maps","layers":[{"img":"assets/map-l0.webp?v=2454cc52","label":"Température"},{"img":"assets/map-l1.webp?v=6444a206","label":"Précipitations"},{"img":"assets/map-l2.webp?v=951e3f59","label":"Vent"},{"img":"assets/map-l3.webp?v=60780834","label":"Nuages"},{"img":"assets/map-l4.webp?v=1a82eba0","label":"Cumul neige"}],"times":["assets/map-t0.webp?v=52d239e4","assets/map-t1.webp?v=77d78ab5","assets/map-t2.webp?v=77ea30d7","assets/map-t3.webp?v=0ad05a28","assets/map-t4.webp?v=a14b8e92","assets/map-t5.webp?v=ec3b6987","assets/map-t6.webp?v=0dcb1bc4","assets/map-t7.webp?v=34244625"]},{"id":"moon","ratio":6.8667,"layers":[{"img":"assets/moon.webp?v=b9cad843"}],"top":"assets/moon-top.webp?v=8013d1f9","bot":"assets/moon-tab.webp?v=1711b95f"}]}</script>
+</section>
+<section class="devsec sec" id="appareils" aria-labelledby="dev-t">
+<span class="sky-mark" data-sky="aurora" style="top:4%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:46%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="dev-t" class="h-sec">Também no iPad e no Apple Watch.</h2><p class="lead">Uma app gratuita para os seus três dispositivos. Cada um tem o seu próprio esquema, pensado para o tamanho do ecrã.</p></header>
+
+<div class="dev-row dev-ipad-row">
+<div class="dev-copy">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="2.800" y="4.500" width="18.400" height="15" rx="2.600"/><path d="M10.500 17.100h3"/></svg><span>iPad</span></p>
+<h3 class="h-chap">Um ecrã maior mostra mais tempo de uma só vez.</h3>
+<p class="chap-text">No iPad, a app passa de 5 para 7 separadores e usa toda a largura do ecrã.</p>
+<ul class="ticks"><li><b>Horário</b>: uma tabela hora a hora com 15 dados (temperatura, sensação térmica, chuva, vento, rajadas, pressão, UV…) e gráficos. O modelo é escolhido por si.</li><li><b>Riscos</b>: oito riscos (chuva, trovoadas, calor, vento, frio, neve, gelo, incêndio), cada um pontuado de 0 a 6 para os próximos 7 dias. A app explica como cada pontuação é calculada.</li><li><b>Comparar</b>: todos os modelos lado a lado, em gráficos maiores.</li><li>Um esquema feito para o ecrã grande: previsões em várias zonas, fichas de detalhe mais largas.</li><li>Widgets extragrandes para o ecrã principal.</li></ul>
+</div>
+<figure class="dev-fig dev-fig-ipad">
+<div class="ipad"><div class="ipad-glass"><div class="ipad-screen"><img class="shot on" src="assets/ipad-horaire.webp?v=24b0c698" width="1440" height="1080" alt="O separador Horário da app no iPad (em francês): a curva de temperatura e o gráfico de precipitação a 10 dias, com a lista de modelos meteorológicos por cima." loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-tableau.webp?v=bbebe73e" width="1440" height="1080" alt="O separador Horário em tabela: uma linha a cada 3 horas, com temperatura, sensação térmica, chuva, humidade, vento, rajadas e pressão." loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-risques.webp?v=1774a7bf" width="1440" height="1080" alt="O separador Riscos no iPad: uma grelha de oito riscos (chuva, trovoadas, calor, vento, frio, neve, gelo, incêndio), pontuados de 0 a 6, para 7 dias." loading="lazy" decoding="async" draggable="false"><img class="shot" src="assets/ipad-methode.webp?v=48f50cfc" width="1440" height="1080" alt="Como os riscos são explicados no iPad: a escala de 0 a 6 de cada um dos oito riscos." loading="lazy" decoding="async" draggable="false"></div></div></div>
+<div class="chips ipad-chips" role="group" aria-label="Escolha o ecrã do iPad a mostrar"><button type="button" aria-pressed="true">Horário: gráficos</button><button type="button" aria-pressed="false">Horário: tabela</button><button type="button" aria-pressed="false">Riscos a 7 dias</button><button type="button" aria-pressed="false">Escalas de 0 a 6</button></div>
+<figcaption class="fine">Capturas reais, com a app em francês (13 idiomas disponíveis). Os separadores Horário e Riscos existem apenas no iPad.</figcaption>
+</figure>
+</div>
+
+<div class="dev-row dev-watch-row rev">
+<div class="dev-copy">
+<p class="tabpill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="6.300" y="6.200" width="11.400" height="11.600" rx="3.400"/><path d="m9.200 6.200.6-3.400h4.400l.6 3.400M9.200 17.800l.6 3.400h4.400l.6-3.400"/><path d="M17.700 10.600H19v2.800h-1.300"/></svg><span>Apple Watch</span></p>
+<h3 class="h-chap">O tempo e a Lua, no seu pulso.</h3>
+<p class="chap-text">Três páginas para deslizar e um mostrador que mostra o tempo num relance.</p>
+<ul class="ticks"><li><b>Agora</b>: temperatura, condições, máxima e mínima do dia, humidade, vento e a Lua.</li><li><b>7 dias</b>: a previsão da semana, com a mínima e a máxima de cada dia.</li><li><b>Lunaria</b>: a Lua real de hoje, a sua fase, o dia do ciclo e as próximas fases com as datas.</li><li><b>Mostrador</b>: uma complicação em formato em linha, circular, retangular ou de canto.</li><li>A sua cidade e as unidades vêm do iPhone. Os 13 idiomas da app também estão lá.</li></ul>
+</div>
+<figure class="dev-fig">
+<div class="watch" role="img" aria-label="Esquema de um Apple Watch a mostrar a página Lunaria: a Lua."><i class="w-crown" aria-hidden="true"></i><i class="w-btn" aria-hidden="true"></i>
+<div class="watch-case"><div class="watch-glass"><div class="watch-screen" aria-hidden="true"><img src="assets/moon-full.webp" width="640" height="640" alt="" loading="lazy" decoding="async"><span class="w-dots"><i></i><i></i><i></i></span></div></div></div></div>
+</figure>
+</div>
+
+<div class="dev-foot">
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>Descarregar na App Store</span></a>
+<p class="fine">Para iOS 17, iPadOS 17 e watchOS 10, ou posterior.<br>O desenho do Apple Watch é um esquema simplificado, não uma captura.</p>
+</div>
+</div>
+</section>
+<section class="models sec" id="models" aria-labelledby="models-t">
+<span class="sky-mark" data-sky="storm" style="top:26%" aria-hidden="true"></span><span class="sky-mark" data-sky="storm" style="top:82%" aria-hidden="true"></span>
+<div class="wrap models-grid">
+<div class="models-copy">
+<h2 id="models-t" class="h-sec">Os modelos meteorológicos nem sempre concordam.</h2>
+<p class="lead">Cada centro meteorológico calcula a sua própria previsão. Para amanhã, são parecidas. Para daqui a oito dias, muito menos. O Liquid Weather coloca-as no mesmo gráfico, diz-lhe se concordam e mostra se a previsão muda de uma execução para a seguinte.</p>
+<ul class="legend" aria-label="Modèles"><li data-model="0"><i style="--c:#ffd166"></i><b>AROME</b><span>Météo-France</span></li><li data-model="1"><i style="--c:#ff8fab"></i><b>ARPEGE</b><span>Météo-France</span></li><li data-model="2"><i style="--c:#6fe3c4"></i><b>ICON</b><span>DWD, Alemanha</span></li><li data-model="3"><i style="--c:#8fb8ff"></i><b>GFS</b><span>NOAA, Estados Unidos</span></li><li data-model="4"><i style="--c:#c9a8ff"></i><b>ECMWF</b><span>Centro europeu</span></li></ul>
+</div>
+<figure class="chart glass" id="chart" data-colors="#ffd166,#ff8fab,#6fe3c4,#8fb8ff,#c9a8ff" data-in="daqui a {n} dias" data-in1="daqui a 1 dia" data-now="Agora" data-agree="Baixa|Razoável|Boa|Muito boa">
+<svg class="chart-svg" viewBox="0 0 800 420" role="img" aria-label="Ilustração: cinco curvas de previsão que se afastam com o tempo" preserveAspectRatio="xMidYMid meet"></svg>
+<div class="chart-axis" aria-hidden="true"><span>Agora</span><span>+3 d</span><span>+6 d</span><span>+10 d</span></div>
+<div class="chart-ui">
+<div class="ctl"><label for="horizon">Com que antecedência?</label><output id="horizon-out" for="horizon">Agora</output>
+<input id="horizon" type="range" min="0" max="100" value="6" step="1"></div>
+<div class="meter" aria-live="polite"><span class="meter-label">Concordância dos modelos</span><span class="meter-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><b class="meter-val">Muito boa</b></div>
+</div>
+<figcaption>Ilustração: cinco dos 14 modelos da app, com curvas de exemplo. Não é uma previsão.</figcaption>
+</figure>
+</div>
+</section>
+<section class="feat sec" id="features" aria-labelledby="feat-t">
+<span class="sky-mark" data-sky="snow" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="snow" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="feat-t" class="h-sec">Tudo o que precisa. Nada a mais.</h2><p class="lead">Uma app para compreender o tempo de agora, o que aí vem e até que ponto confiar nele.</p></header>
+<ul class="toc">
+<li class="toc-row"><h3>Previsões de especialista</h3><div class="toc-body"><p>Hora a hora e até 10 dias: temperatura, sensação térmica, vento, rajadas, humidade, pressão, UV, precipitação. Toque em qualquer valor para ver o detalhe.</p></div></li>
+<li class="toc-row"><h3>Avisos e riscos</h3><div class="toc-body"><p>Avisos oficiais do MeteoAlarm para a sua zona, notificações úteis e indicadores de risco que se leem num relance.</p><div class="levels" aria-hidden="true"><span class="lv lv0">Verde</span><span class="lv lv1">Amarelo</span><span class="lv lv2">Laranja</span><span class="lv lv3">Vermelho</span></div></div></li>
+<li class="toc-row"><h3>Do céu ao cume</h3><div class="toc-body"><ul class="tags"><li>Montanha e neve</li><li>Mar</li><li>Índice UV</li><li>Qualidade do ar</li><li>Pólen</li><li>Sol</li><li>Pressão</li><li>Tendência sazonal</li><li>Risco de incêndio florestal (EFFIS)</li><li>Relâmpagos (satélite)</li></ul></div></li>
+<li class="toc-row"><h3>No seu idioma</h3><div class="toc-body"><ul class="langs"><li lang="fr">Français</li><li lang="en">English</li><li lang="de">Deutsch</li><li lang="es">Español</li><li lang="it">Italiano</li><li lang="pt">Português</li><li lang="nl">Nederlands</li><li lang="tr">Türkçe</li><li lang="ru">Русский</li><li lang="ar" dir="rtl">العربية</li><li lang="zh-Hans">简体中文</li><li lang="ja">日本語</li><li lang="ko">한국어</li></ul><p>Toda a app está disponível em 13 idiomas.</p></div></li>
+<li class="toc-row"><h3>Fluida sob o seu dedo</h3><div class="toc-body"><p>Uma interface em vidro líquido feita para iOS: tudo responde, tudo se anima, nada atrapalha.</p></div></li>
+<li class="toc-row"><h3>Onde quer que esteja</h3><div class="toc-body"><p>iPhone, iPad, Apple Watch. Widgets para o ecrã principal e o ecrã bloqueado, complicações, um painel de riscos no iPad.</p><ul class="tags"><li>iPhone</li><li>iPad</li><li>Apple Watch</li><li>Widgets</li><li>Complicações</li></ul><p><a class="btn btn-glass" href="#appareils">Ver iPad e Apple Watch</a></p></div></li>
+</ul>
+</div>
+</section>
+<section class="newsec sec" id="news" aria-labelledby="news-t">
+<span class="sky-mark" data-sky="drizzle" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="drizzle" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head sec-head-row"><div><h2 id="news-t" class="h-sec">Notícias do tempo</h2><p class="lead">O que o céu anda a fazer, explicado de forma simples.</p></div>
+<a class="btn btn-glass" href="actualites-pt.html">Todas as notícias</a></header>
+<div class="rail" id="news-rail" data-lang="pt" data-page="actualites-pt.html" data-error="Os artigos não carregam neste momento. Tente novamente daqui a pouco."><p class="rail-msg">A carregar artigos…</p></div>
+<noscript><p class="rail-msg">As notícias precisam de JavaScript aqui. Também pode lê-las na página Notícias.</p></noscript>
+</div>
+</section>
+<section class="soon sec" id="soon" aria-labelledby="soon-t">
+<span class="sky-mark" data-sky="fog" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="fog" style="top:80%" aria-hidden="true"></span>
+<div class="wrap">
+<header class="sec-head"><h2 id="soon-t" class="h-sec">Novidades</h2><p class="lead">Os mapas de poluição e de avisos já estão na app. O Ask Liquid fica mais preciso ainda este ano.</p></header>
+<div class="soon-grid">
+<article class="soon-card soon-a glass">
+<p class="when">Já na app</p>
+<h3>Mapas de poluição e de avisos</h3>
+<div class="soon-text"><p>O mapa de avisos do MeteoAlarm mostra os alertas meteorológicos oficiais zona a zona, em toda a Europa, do verde ao vermelho.</p><p>O mapa de poluição mostra a qualidade do ar com o índice europeu, a partir de dados do Copernicus CAMS. Fica mais preciso à medida que amplia.</p></div>
+<div class="soon-shots">
+<figure><img src="actualites/2026-10-27-cartes-pollution-vigilance-apple-pcc/images/fig1.jpg" width="900" height="1605" loading="lazy" decoding="async" alt="O mapa de avisos no separador Mapas."><figcaption>O mapa de avisos no separador Mapas.</figcaption></figure>
+<figure><img src="actualites/2026-10-27-cartes-pollution-vigilance-apple-pcc/images/fig2.jpg" width="900" height="1635" loading="lazy" decoding="async" alt="O mapa de poluição: o índice europeu de qualidade do ar."><figcaption>O mapa de poluição: o índice europeu de qualidade do ar.</figcaption></figure>
+</div>
+</article>
+<article class="soon-card soon-b glass">
+<p class="when">Ainda este ano</p>
+<h3>Ask Liquid com Apple Private Cloud Compute</h3>
+<div class="soon-text"><p>Com ligação à internet, o Ask Liquid vai apoiar-se num modelo mais potente: mais informação de cada vez, respostas melhores e mais precisas. Sem ligação, continua a funcionar com o modelo do seu iPhone.</p><p>Segundo a Apple, este serviço foi concebido para proteger a privacidade: os dados do seu pedido não são armazenados nem conservados depois de dada a resposta.</p></div>
+</article>
+</div>
+</div>
+</section>
+<section class="privsec sec" id="privacy" aria-labelledby="priv-t">
+<span class="sky-mark" data-sky="cirrus" style="top:12%" aria-hidden="true"></span><span class="sky-mark" data-sky="cirrus" style="top:88%" aria-hidden="true"></span>
+<div class="wrap">
+<h2 id="priv-t" class="h-sec">O seu tempo é consigo.</h2>
+<div class="priv-cols">
+<div><h3>Sem conta</h3><p>Sem registo, sem início de sessão: abra a app e já está.</p></div>
+<div><h3>Sem anúncios, sem rastreio</h3><p>Sem publicidade e sem sistema próprio de rastreio publicitário.</p></div>
+<div><h3>Localização opcional</h3><p>Permita-a para o tempo local ou escolha simplesmente uma cidade. O controlo é seu.</p></div>
+</div>
+<p class="priv-link"><a class="btn btn-glass" href="privacy-pt.html">Ler a política de privacidade</a></p>
+<div class="hood">
+<div class="hood-copy"><h3 class="h-sub">Diretamente da fonte.</h3><p>Os mapas leem os ficheiros abertos da Météo-France, do DWD e da NOAA e descodificam-nos no seu dispositivo. Nenhum servidor do Liquid Weather fica entre si e os dados oficiais.</p></div>
+<ol class="pipe" aria-label="Do ficheiro oficial ao seu mapa, sem servidor do Liquid Weather"><li>Météo-France, DWD, NOAA</li><li>Ficheiros GRIB2 abertos</li><li>Descodificados no seu iPhone</li><li>O seu mapa, de imediato</li></ol>
+</div>
+</div>
+</section>
+<section class="faq sec" id="faq" aria-labelledby="faq-t">
+<span class="sky-mark" data-sky="golden" style="top:20%" aria-hidden="true"></span><span class="sky-mark" data-sky="golden" style="top:80%" aria-hidden="true"></span>
+<div class="wrap faq-wrap"><h2 id="faq-t" class="h-sec">Perguntas e respostas.</h2><div class="faq-list"><details><summary>O Liquid Weather é gratuito?</summary><p>Sim. A app é gratuita, sem anúncios e sem subscrição.</p></details><details><summary>De onde vêm os dados?</summary><p>As previsões vêm do Open-Meteo. Os mapas leem dados abertos diretamente da Météo-France (AROME, ARPEGE), do DWD (ICON) e da NOAA (GFS). A Lua é calculada no dispositivo; os relâmpagos vêm do satélite da EUMETSAT; os avisos, do MeteoAlarm; o risco de incêndio, do Copernicus EFFIS.</p></details><details><summary>Os mapas são de radar?</summary><p>Não, e a app di-lo claramente: são previsões de modelos, nunca observações de radar. Só a camada de relâmpagos é uma observação por satélite.</p></details><details><summary>Que dispositivos são compatíveis?</summary><p>iPhone (iOS 17 ou posterior), iPad (iPadOS 17 ou posterior) e Apple Watch (watchOS 10 ou posterior). Os resumos e o assistente de IA funcionam em dispositivos compatíveis com o Apple Intelligence.</p></details><details><summary>Tenho de ativar a localização?</summary><p>Não. É opcional: pode escolher uma cidade manualmente e alterar a permissão em qualquer altura nas Definições do iOS.</p></details><details><summary>Como posso contactar-vos?</summary><p>Por email para <a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a>, ou a partir da página de suporte. Lemos tudo.</p></details></div></div>
+</section>
+<section class="finale sec" id="soutenir" aria-labelledby="cta-t">
+<span class="sky-mark" data-sky="aurora" style="top:22%" aria-hidden="true"></span><span class="sky-mark" data-sky="aurora" style="top:100%" aria-hidden="true"></span>
+<div class="wrap">
+<div class="finale-cta"><h2 id="cta-t" class="h-sec">Pronto para ver o céu de outra forma?</h2>
+<a class="btn btn-store btn-lg" href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M16.5 3c.1 1.2-.4 2.4-1.1 3.2-.8.9-1.9 1.5-3 1.4-.1-1.2.4-2.4 1.1-3.1.8-.9 2-1.4 3-1.5zM20 17.2c-.5 1.2-.8 1.7-1.5 2.7-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-4 1c-1.7 0-2.9-1.6-3.9-3C.9 16.200.6 11.700 2.100 9.300 3.200 7.600 5 6.600 6.700 6.600c1.700 0 2.800 1 4.200 1 1.400 0 2.200-1 4.200-1 1.500 0 3.100.8 4.200 2.200-3.700 2-3.100 7.300.7 8.400z"/></svg><span>Descarregar na App Store</span></a></div>
+<div class="coffee glass">
+<div class="cup" aria-hidden="true"><svg viewBox="0 0 120 120"><g class="steam"><path d="M44 40c-6-8 6-12 0-22"/><path d="M60 40c-6-8 6-12 0-22"/><path d="M76 40c-6-8 6-12 0-22"/></g><path class="cup-body" d="M24 52h64v26a28 28 0 0 1-28 28h-8a28 28 0 0 1-28-28z"/><path class="cup-handle" d="M88 58h6a12 12 0 0 1 0 24h-6"/><path class="cup-saucer" d="M18 112h76"/></svg></div>
+<div class="coffee-copy"><h3>O Liquid Weather é gratuito, sem anúncios e sem subscrição.</h3><p>Se gostar, pode pagar-me um café. Ajuda-me a continuar a melhorar a app.</p>
+<p class="coffee-cta"><a class="btn btn-coffee btn-lg" href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M4 8h13v5a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5v2M12 2.5v2"/></svg><span>Pague-me um café</span></a></p>
+<p class="fine">A ligação abre o Buy Me a Coffee.</p></div>
+</div>
+<div class="contact">
+<div><h3>Uma pergunta, uma ideia, um problema?</h3><p>Escreva-nos. Lemos tudo.</p></div>
+<div class="contact-actions"><a class="btn btn-glass btn-lg" href="mailto:supportliquidweatherapp@gmail.com?subject=Liquid%20Weather%20%E2%80%94%20Support"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg><span>Suporte por email</span></a>
+<p class="mail"><a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a></p>
+<p class="fine"><a href="support-pt.html">Página de suporte</a></p></div>
+</div>
+</div>
+</section>
+</main>
+<footer class="foot">
+<div class="wrap foot-grid">
+<div class="foot-brand"><a class="brand" href="index-pt.html"><img src="assets/icon.png" width="40" height="40" alt=""><span>Liquid Weather</span></a><p>O tempo em vidro líquido.</p></div>
+<nav aria-label="Ligações"><h2>Ligações</h2><ul>
+<li><a href="index-pt.html">Início</a></li>
+<li><a href="actualites-pt.html">Notícias</a></li>
+<li><a href="privacy-pt.html">Privacidade</a></li>
+<li><a href="support-pt.html">Suporte</a></li>
+<li><a href="https://apps.apple.com/us/app/liquid-weather/id6807434223" target="_blank" rel="noopener">App Store</a></li>
+<li><a href="https://buymeacoffee.com/liquidweatherapp" target="_blank" rel="noopener">Pague-me um café</a></li></ul></nav>
+<div><h2>Contacto</h2><ul><li><a href="mailto:supportliquidweatherapp@gmail.com">supportliquidweatherapp@gmail.com</a></li><li>Site: <a href="https://christopherjacquescj.github.io/liquid-weather-site/">christopherjacquescj.github.io/liquid-weather-site</a></li></ul></div>
+</div>
+<!--foot-langs--><nav class="wrap foot-langs" aria-label="Idioma"><ul><li><a href="index.html" lang="fr" hreflang="fr">Français</a></li><li><a href="index-en.html" lang="en" hreflang="en">English</a></li><li><a href="index-de.html" lang="de" hreflang="de">Deutsch</a></li><li><a href="index-es.html" lang="es" hreflang="es">Español</a></li><li><a href="index-it.html" lang="it" hreflang="it">Italiano</a></li><li><a href="index-pt.html" lang="pt" hreflang="pt" aria-current="page">Português</a></li><li><a href="index-nl.html" lang="nl" hreflang="nl">Nederlands</a></li><li><a href="index-tr.html" lang="tr" hreflang="tr">Türkçe</a></li><li><a href="index-ru.html" lang="ru" hreflang="ru">Русский</a></li><li><a href="index-ar.html" lang="ar" hreflang="ar" dir="rtl">العربية</a></li><li><a href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></li><li><a href="index-ja.html" lang="ja" hreflang="ja">日本語</a></li><li><a href="index-ko.html" lang="ko" hreflang="ko">한국어</a></li></ul></nav><!--/foot-langs-->
+<p class="wrap legal">© 2026 Liquid Weather. Dados: Open-Meteo, Météo-France (Licence Ouverte 2.0), DWD, NOAA, ECMWF, EUMETSAT, MeteoAlarm, Copernicus. Estas organizações não patrocinam nem apoiam o Liquid Weather. Os ecrãs apresentados são capturas reais da app (dados do dia da captura).</p>
+</footer>
+<button type="button" class="sky-pause glass" aria-pressed="false" data-label-pause="Pausar o céu animado" data-label-play="Reproduzir o céu animado" aria-label="Pausar o céu animado"><span class="i-pause"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M9 5v14M15 5v14"/></svg></span><span class="i-play"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" ><path d="M8 5.500v13l10.500-6.500z"/></svg></span></button>
+<script src="js/sky.js?v=c0dda4a7" defer></script>
+<script src="js/fx.js?v=f9a43b85" defer></script>
+<script src="js/site.js?v=93370cf4" defer></script>
+<script src="js/home.js?v=a0a8ec8b" defer></script>
+
+</body></html>

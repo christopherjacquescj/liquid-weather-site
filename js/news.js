@@ -20,7 +20,7 @@
 
   function el(tag, cls, text) { var e = doc.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   /* un morceau d'interface : toujours dans la langue du site, même quand l'article est lu dans une autre langue */
-  function ui(tag, cls) { var e = el(tag, cls); e.lang = C.lang; e.dir = 'ltr'; return e; }
+  function ui(tag, cls) { var e = el(tag, cls); e.lang = C.lang; e.dir = C.lang === 'ar' ? 'rtl' : 'ltr'; return e; }
   var colon = function () { return C.lang === 'fr' ? ' : ' : ': '; };
   var fold = function (s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); };
   var catKey = function (a) { return (a.category && (a.category.fr || a.category.en)) || ''; };
@@ -203,7 +203,8 @@
   }
   function pickLang(art, want) {
     var ok = function (l) { return !!(l && art.body && art.body[l] && LANGS.some(function (x) { return x[0] === l; })); };
-    return ok(want) ? want : ok(C.lang) ? C.lang : ok('fr') ? 'fr' : 'en';
+    /* pas d'article dans la langue de la page (néerlandais, russe, turc, chinois, japonais, coréen) : on le lit en anglais */
+    return ok(want) ? want : ok(C.lang) ? C.lang : (C.lang !== 'fr' && ok('en')) ? 'en' : ok('fr') ? 'fr' : 'en';
   }
   function creditLine(o) {
     if (!o || !o.credit) return null;
@@ -328,7 +329,7 @@
     return h1;
   }
   function renderMessage(title, text, withLatest) {
-    reader.textContent = ''; reader.lang = C.lang; reader.dir = 'ltr';
+    reader.textContent = ''; reader.lang = C.lang; reader.dir = C.lang === 'ar' ? 'rtl' : 'ltr';
     reader.appendChild(backLink());
     var head = el('header', 'reader-head'), h1 = el('h1', null, title); h1.tabIndex = -1;
     head.appendChild(h1); if (text) head.appendChild(el('p', 'stand', text)); reader.appendChild(head);

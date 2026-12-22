@@ -21,6 +21,28 @@
     doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   }
 
+  /* ---------- la barre s'ajuste à son contenu (le script posé après l'en-tête fait le premier réglage) ---------- */
+  if (window.LWfitNav) {
+    var fitRaf = 0, refit = function () { cancelAnimationFrame(fitRaf); fitRaf = requestAnimationFrame(window.LWfitNav); };
+    window.addEventListener('resize', refit);
+    window.addEventListener('load', refit);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(refit);
+  }
+
+  /* ---------- le menu des langues ---------- */
+  var langSel = $('.lang-sel');
+  if (langSel) {
+    /* on garde l'article ouvert (?a=…) en changeant de langue ; sa langue de lecture (&l=…) suit celle de la page */
+    langSel.addEventListener('change', function () {
+      var a = /[?&]a=([^&#]+)/.exec(location.search);
+      location.href = langSel.value + (a ? '?a=' + a[1] : '');
+    });
+    /* retour arrière : le menu réaffiche la langue de la page */
+    window.addEventListener('pageshow', function () {
+      for (var i = 0; i < langSel.options.length; i++) if (langSel.options[i].defaultSelected) langSel.selectedIndex = i;
+    });
+  }
+
   /* ---------- le ciel ---------- */
   var canvas = $('#sky');
   var sky = canvas && window.LWSky ? window.LWSky.mount(canvas, { reduced: reduce }) : null;
@@ -149,7 +171,9 @@
   if (ml && window.LWSky) {
     var ph = window.LWSky.moonPhase(), names = ml.getAttribute('data-moon-names').split('|');
     var pct = Math.round((1 - Math.cos(ph * 2 * Math.PI)) / 2 * 100);
-    ml.textContent = ml.getAttribute('data-moon-tpl').replace('{name}', names[Math.floor(ph * 8 + 0.5) % 8].toLowerCase()).replace('{pct}', String(pct));
+    var moonName = names[Math.floor(ph * 8 + 0.5) % 8], pageLang = root.lang || 'fr';
+    if (pageLang !== 'de') { try { moonName = moonName.toLocaleLowerCase(pageLang); } catch (e) { moonName = moonName.toLowerCase(); } }
+    ml.textContent = ml.getAttribute('data-moon-tpl').replace('{name}', moonName).replace('{pct}', String(pct));
     ml.hidden = false;
   }
 
@@ -168,7 +192,9 @@
       });
       return cache;
     },
-    pick: function (o, lang) { return (o && (o[lang] || o.fr || o.en)) || ''; },
+    pick: function (o, lang) { return (o && (o[lang] || o.en || o.fr)) || ''; },
+    /* la langue dans laquelle l'article sera vraiment affiché */
+    shown: function (a, lang) { var t = (a && a.title) || {}; return t[lang] ? lang : t.en ? 'en' : 'fr'; },
     date: function (iso, lang) {
       try { return new Intl.DateTimeFormat(lang, { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso)); }
       catch (e) { return String(iso).slice(0, 10); }
@@ -181,7 +207,7 @@
       el.className = 'card' + (kind ? ' card-' + kind : '');
       /* pageLang : la langue de la page, quand l'article est présenté dans une autre langue (l'adresse garde alors ?l=) */
       el.href = this.href(o.page, a.id, lang, o.pageLang || lang);
-      if (lang) { el.lang = lang; el.dir = lang === 'ar' ? 'rtl' : 'ltr'; }
+      if (lang) { var shown = this.shown(a, lang); el.lang = shown; el.dir = shown === 'ar' ? 'rtl' : 'ltr'; }
       var img = doc.createElement('div'); img.className = 'card-img';
       var im = new Image(); im.alt = ''; im.loading = kind === 'lead' ? 'eager' : 'lazy'; im.decoding = 'async'; im.width = 1600; im.height = 900;
       im.src = 'actualites/' + a.folder + '/' + a.cover; img.appendChild(im);

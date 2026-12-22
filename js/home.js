@@ -7,6 +7,26 @@
   var smooth = function (t) { return t * t * (3 - 2 * t); };
   var band = function (a, b, x) { return smooth(clamp((x - a) / (b - a), 0, 1)); };
 
+  /* ================= le grand titre tient toujours dans le premier écran ================= */
+  // D'une langue à l'autre (et d'une police système à l'autre), le titre n'a pas la même longueur :
+  // on le réduit pas à pas tant que le premier chapitre dépasse la place disponible sous la barre.
+  (function heroFit() {
+    var h = $('.h-hero'), chap = h && h.closest('.chap'), copy = chap && chap.parentNode, stage = copy && copy.parentNode;
+    if (!h || !stage) return;
+    function fit() {
+      h.style.fontSize = '';
+      var cs = getComputedStyle(copy);
+      var room = stage.clientHeight - Math.max(parseFloat(cs.paddingTop) || 0, 76) - (parseFloat(cs.paddingBottom) || 0);
+      var size = parseFloat(getComputedStyle(h).fontSize);
+      for (var i = 0; i < 18 && size > 30 && chap.offsetHeight > room; i++) { size *= 0.94; h.style.fontSize = size.toFixed(1) + 'px'; }
+    }
+    var raf = 0, later = function () { cancelAnimationFrame(raf); raf = requestAnimationFrame(fit); };
+    fit();
+    window.addEventListener('resize', later);
+    window.addEventListener('load', later);
+    if (doc.fonts && doc.fonts.ready) doc.fonts.ready.then(later);
+  })();
+
   /* ================= la visite ================= */
   (function tourInit() {
     var tour = $('.tour'), dataEl = $('#tour-data');
